@@ -1,0 +1,1131 @@
+[
+  {
+    "id": 460848,
+    "job_name": "AI安全与隐私工程师",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "面向2028年1月1日后毕业的在校生，日常实习。\n1、编程基础： 熟练掌握 Python，熟悉 LangChain、LlamaIndex 或类似的 Agent 开发框架。\n2、AI 视野： 深入理解 LLM 的推理机制及 RAG 架构，熟悉 OWASP Top 10 for LLM 风险分类。\n3、安全背景： 熟悉常见的 Web 安全漏洞（如 SSRF、注入、权限逻辑漏洞），并能理解其在 AI 场景下的演变。\n4、加分项： 有过对主流 AI 应用（如 GPTs、大模型插件）的实战漏洞挖掘经验；熟悉差分隐私或脱敏算法。",
+    "infos": "1、Agent 攻防红队： 针对智能体系统进行“提示词攻击”测试（如直接/间接提示词注入、越权提权），挖掘 Agent 在自主决策路径上的漏洞。\n2、工具调用安全（Tool/Plugin Security）： 评估并设计 Agent 调用外部接口（API、数据库、Shell）时的安全校验机制，防止非法指令执行。\n3、RAG 与隐私保护： 负责检索增强生成（RAG）过程中的数据权限控制，确保 Agent 在多租户、多角色环境下不发生敏感信息越权泄露。\n4、防御组件研发： 开发与维护 AI 护栏（Guardrails）系统，对模型输入输出进行实时扫描、敏感词过滤及有害意图拦截。\n5、业务风险建模： 针对特定业务场景（如 AI 助手、自动化办公）进行威胁建模，制定 Agent 行为的安全基线。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "Python",
+        "Shell",
+        "攻防",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460746,
+    "job_name": "【快Star】安全工程师-安全攻防Agentic AI方向",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、2027届毕业生，计算机、网络空间安全、人工智能、密码学、数学等相关专业，硕士及以上优先；\n2、在 AI/大模型 与 安全 中至少一个方向具备扎实功底，并对另一方向有强烈兴趣和学习意愿；\n3、熟练掌握Python/Go/C/C++中至少一门，具备一定的安全或AI工具开发经验。\n4、在AI、安全等方向有顶会论文，开源代表作，或者 参与过知名CTF竞赛并取得优秀成绩\n加分项：\n1. 在 AI/大模型 与 安全 交叉方向有论文、开源项目或竞赛成绩；\n2. 深度参与过知名AI安全类开源项目的源码级研究；\n3. 有知名大厂或机构的实习经验者；\n4. GitHub / 个人博客 / 技术分享能体现长期、有品味的技术轨迹。",
+    "infos": "在大型互联网企业真实攻防战场上，安全已不再是&quot;人海 + 规则&quot;能撑住的游戏。我们正在组建一支以 AI 为第一生产力的安全攻防团队，目标是构建一套能够自主思考、自主决策、自主行动的 Agentic AI 系统，把红蓝对抗、漏洞挖掘与应急响应推向新的能力上限。我们要找的不是&quot;会调 API 的工程师&quot;，而是能把基础大模型从&quot;通用助手&quot;***成&quot;顶级安全专家&quot;的人。你将参与的事情包括：\n1、基础大模型的安全领域增强：探索面向漏洞理解、漏洞利用链推理、代码审计、流量与日志语义解析的指令微调、SFT、RLHF、RLEF等技术路线；解决安全语料稀缺、长上下文代码推理、跨模态（代码 / 流量 / 二进制 / 日志）对齐等核心难题。\n2、Agentic AI 系统的设计与落地：从零参与构建面向企业级攻防场景的多 Agent 协作框架，实现 漏洞挖掘 → 漏洞修复 → 攻击检测 → 事件研判 → 事件响应 的端到端闭环；包括规划与反思机制、工具使用、长程记忆、自博弈与红蓝对抗训练环境。\n3、高质量评测体系建设：定义并落地基础大模型 + Agent 双层评测基准，覆盖 CTF、真实 CVE 复现、漏洞挖掘、复杂入侵链研判等场景；让&quot;能力提升&quot;可度量、可复现、可对比业界 SOTA。\n4、从研究到生产的闭环：你的代码不会停留在论文里——它会直接跑在快手服务数亿用户的复杂业务体系一线，对抗真实攻击者。",
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "安全审计",
+        "应急响应",
+        "攻防"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 67720,
+    "job_name": "云计算软件开发工程师",
+    "recruit_type": "社招",
+    "query": "云计算工程师",
+    "requirements": "1.熟悉Java/C/C++/python/js其中一门语言，了解基础的数据结构和常用算法，熟练使用spring开源框架进行项目开发，有成功的项目交付经验；具备良好的沟通和团队协作能力，有良好的数据敏感度；\n2.优先录取有大数据开发经验，熟悉Spark、Hadoop、Flink等任意数据开发技能，了解数据离线与实时计算平台开发；",
+    "infos": "1.负责华为云领域的数据中台的代码开发，打造华为云研发领域统一的数据中台；\n2.保证代码质量满足性能、安全和可靠性等质量要求，提升用户体验；\n3.负责现网版本问题的修复、闭环、质量提升，持续迭代；",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "华为"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461145,
+    "job_name": "用户体验工程师(整车安全方向)-汽车",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、车辆、电子、机械、心理学、人机工程、交通工程等相关专业；\n2、具备用户视角，能识别安全体验痛点；善于将\"用户安全感\"转化为工程目标，并推动跨团队协同落地；\n3、具备以下任一即可：\n(1)用户研究/产品/交互实习或项目经验；\n(2)汽车车课题、竞赛、社团等经历；\n(3)对智能安全功能有使用体验及独立思考；\n(4)软性素质：表达清晰，逻辑严谨，学习能力强，具备团队协作意识。",
+    "infos": "1、岗位核心价值：让安全功能从\"有\"变成\"好用、爱用\" 一一 站在用户现角，探索智能汽车的安全体验设计与标准；\n2、安全体验设计：基于\"上车前、用车中、离车后\"全场景，从消费者用车视角感知评估车辆在各功能场景下的安全表现，识别风险与体验痛点，推动安全体验持续优化；\n3、用户研究与需求洞察：基于调研、实车体验及市场数据，挖掘技术与安全体验的认知gap。将\"用户安全感\"转化为可量化、可工程的开发目标，并落地实施。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 424909,
+    "job_name": "网络工程师（实习）",
+    "recruit_type": "校招",
+    "query": "网络工程师",
+    "requirements": "任职要求：\n1、学习能力强、有一定的思维分析力\n2、有较强沟通能力，能与同事、外单位协作人员顺畅沟通\n3、有无经验均可，可接纳应届毕业生(不限制专业)\n职位福利:包住、包吃、带薪年假、绩效奖金、五险一金、出差补贴",
+    "infos": "岗位职责：\n1、负责日常技术运营维护、事务处理\n2、可以掌握计算机软件及网络的运维技术\n3、熟悉基础设施的运行和维护\n4、负责突发事件的快速响应和排查系统及网络故障的能力。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 471959,
+    "job_name": "网络安全",
+    "recruit_type": "实习",
+    "query": "网络安全",
+    "requirements": "1、专业与学历： 拥有计算机、软件、信息安全、密码学、人工智能、数学等相关安全专业背景，其中网络安全、AI安全相关专业优先；\n2、基础知识： 具备扎实全面的计算机、网络（TCP/IP）、操作系统（熟悉Linux/鸿蒙OS）等方面的基础知识；\n3、安全技能： 熟悉网络安全、应用安全、OS安全、AI安全、信息安全等相关领域，具备安全设计与开发、威胁分析、漏洞挖掘、攻击溯源等技能；\n4、编程能力： 熟悉主流编程语言之一（C/C++/Java/Python/Shell/Go/Rust/ArkTS等），熟悉主流数据库，了解防火墙、入侵检测等主流互联网安全技术和产品；\n5、其他：有网络安全实习经验、知名网络安全证书或华为公司系列认证证书（HCIE/HCNP/HCNA）、网络安全大赛（如CTF）经验优先。",
+    "infos": "本岗位包含以下多个细分方向，符合其中任意一项即可。\n1、AI for Security与AI安全：探索并应用AI技术辅助安全工作（如代码审计、自动化漏洞挖掘、恶意流量检测等）以提升效率；同时开展AI应用自身安全测试与验证（如大模型越狱、提示词注入、对抗样本等），保障公司AI业务应用的安全可靠；\n2、安全评估与测试： 负责公司产品的安全评估与验证，从安全视角进行独立安全验证和揭示风险，看护产品安全质量；\n3、渗透测试与攻防技术： 负责端到端产品与解决方案的安全竞争力验证，开展常规的渗透测试与红蓝对抗，助力提升业务安全水位；\n4、安全工程与运营： 参与构建自动化安全测试工具链（如安全设计、安全开发），结合业务场景落地公司流程，保障产品生命周期安全，结合业务场景构建安全纵深防护体系，保障业务安全运营；\n5、应急响应与风险处置： 建立健全安全事件响应机制，负责突发安全事件的应急处置与调查溯源；协助建设安全防御平台，闭环产品安全风险，从而构筑外部客户对公司产品的信任。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "华为",
+        "安全审计",
+        "安全运营",
+        "应急响应",
+        "攻防",
+        "渗透测试",
+        "网络自动化",
+        "防火墙"
+      ],
+      "certs": [
+        "HCIE"
+      ]
+    }
+  },
+  {
+    "id": 335008,
+    "job_name": "运维",
+    "recruit_type": "校招",
+    "query": "IT运维",
+    "requirements": "测试岗位，请勿投递、、、、、",
+    "infos": "测试岗位，请勿投递。。。。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 465426,
+    "job_name": "2027校招-系统集成工程师-北京",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "The skills you bring\nA master’s degree or above in Electronics Engineering, Electromagnetic Field and Microwave Technology, Wireless Communication, Telecommunication Engineering, Electronic Information Engineering or a related field.\nSolid knowledge of radio transceivers, wireless communication systems and analog/digital signal processing.\nInterest in radio product design, RF technology, system integration or embedded systems.\nGood analytical, troubleshooting and problem-solving skills.\nFamiliarity with spectrum analyzers, signal generators, network analyzers or other RF instruments is an advantage.\nProgramming or scripting experience in MATLAB, Python, VEE, C# or similar languages is a plus.\nKnowledge of LTE, 5G NR or other wireless standards is an advantage.\nUnderstanding of high-volume product manufacturing is a plus.\nStrong communication and collaboration skills in multicultural teams.\nProficient English speaking and writing skills.",
+    "infos": "About the opportunity\nJoin Ericsson’s Beijing Radio Product Integration team and help develop radio products used in global mobile networks.\nOur team integrates radio hardware, software and algorithms into complete Ericsson products. We collaborate with ASIC/FPGA, digital hardware, RF transceiver, power amplifier, software, algorithm, antenna, system design, production test and verification teams across Beijing, Sweden and Canada.\nAs a graduate engineer, you will gain hands-on exposure to the full radio product lifecycle, including board bring-up, system integration, performance optimization, manufacturing support and customer issue resolution. You will work with GSM, WCDMA, LTE and 5G NR technologies and develop a broad system-level understanding of wireless communication products.\nWhat you will do\nSupport radio board bring-up, hardware access, basic radio integration and feature verification.\nIntegrate hardware, software and algorithms to achieve complete radio functionality and performance.\nMeasure, analyze and optimize radio performance for GSM, WCDMA, LTE and 5G NR products.\nTroubleshoot issues across hardware, software, RF and algorithm domains, and support root-cause analysis.\nUse RF instruments and engineering tools to investigate functional, performance and quality issues.\nDevelop scripts or automation tools to improve testing and integration efficiency.\nSupport product verification, production test development and high-volume manufacturing readiness.\nCollaborate with product development teams to review requirements, test results and technical solutions.\nAnalyze and resolve issues from product development, manufacturing and customer deployments.\nDocument test results, technical findings, root causes and improvement actions.",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "网络排障"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 459890,
+    "job_name": "【27秋招】AI安全与隐私工程师（实习）",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "教育背景：计算机科学、人工智能或相关方向，在 ACL, EMNLP, NeurIPS, ICLR 等顶会有高质量论文发表。\n深厚理论背景：深入理解强化学习、博弈论或控制论在 AI 安全中的应用。\n创新能力：能够从 0 到 1 提出解决“黑盒攻击”或“间接注入”的防御架构，而非仅仅依赖现有的过滤规则。\n视野：对 AGI 时代的对齐问题（Superalignment）有深刻见解。",
+    "infos": "1、Agent 决策一致性与对齐研究： 研究如何通过强化学习（RLHF/DPO）或构造新型损失函数，确保 Agent 在执行复杂长链路任务时，其行为逻辑始终符合人类伦理与预设安全基线；\n2、多智能体对抗博弈： 探索多 Agent 协作环境下的安全风险，研究智能体之间是否存在潜在的“共谋”绕过安全机制，并设计去中心化的安全审计机制；\n3、形式化验证与逻辑安全： 尝试利用形式化方法（Formal Methods）验证 Agent 动作空间的安全性，将模糊的语言指令转化为可数学证明的逻辑约束；\n4、动态隐私追踪技术： 研究在 Agent 频繁调用外部工具、跨应用传输数据时，如何实现细粒度的隐私数据动态追踪与策略强制执行。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "ACL",
+        "IDS/IPS",
+        "安全审计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460907,
+    "job_name": "无线通信射频驱动工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1.通信/信号处理/电子/计算机/软件工程等相关专业本科及以上学历；\n2.掌握C/C++/Python/汇编等编程语言；\n3.有无线通信软件开发经验者优先，射频背景经验优先；\n4.具有ARM/DSP开发经验、嵌入式软件开发经验者优先；\n5.需要能够熟练阅读英文资料；\n6.积极主动、较强的学习/沟通能力、团队协作能力。",
+    "infos": "1.2G/3G/4G/5G/6G等无线通信射频驱动软件的设计、开发、测试、维护以及优化；\n2.通信芯片pre-silicon&post-silicon阶段芯片验证工作\n3.射频相关场景，研发测试平台搭建以及测试用例的设计、开发以及维护；\n4. 射频校准、综测方案的开发与问题分析，保障量产测试质量\n5. 协助分析和解决生产及客户端的射频相关问题，提供技术支持",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460582,
+    "job_name": "系统运维工程师",
+    "recruit_type": "实习",
+    "query": "运维工程师",
+    "requirements": "1、统招本科及以上学历，计算机相关专业；\n2、有扎实的计算机基础知识，熟悉linux、windows系统及应用，熟悉网络基础知识；\n3、熟练使用Shell、Python、Go、powershell等脚本编程语言的一种；\n4、有AD域控、Exchange邮件系统基础优先；\n5、学习和总结能力强，有良好的沟通协作能力、充满正能量的心态、强烈的责任心和进取心。",
+    "infos": "1、负责IT基础架构运维体系的建设和优化改进；\n2、负责邮件系统、域控系统、办公电话系统、呼叫中心系统等运维管理相关工作，确保IT办公系统安全可靠稳定运行；\n3、完成上级领导交给的其他相关工作。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Windows Server"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430170,
+    "job_name": "2026届校招-安全工程师（北京）(J14529)",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "1. 2026年毕业，本科及以上学历，计算机、软件、网络工程，信息安全等相关专业；\n2. 热受安全工作，具备良好的职业操守，认同安全行业的发展前景；\n3. 对安全技术或安全合规有深厚的兴趣，愿意从事安全相关的工作；\n4. 使用过常用的自动化安全测试工具，至少熟悉hp webinspect nmap metasploit其中的一种，或者有webgoat、burpsuit等测试工具使用经验者优先；\n5. 有安全攻防比赛经验、在补天等漏洞平台提交过漏洞、有HW相关经验者优先；\n6. 对ISO27001或等保三级等安全合规标准有一定的了解，并有兴趣做相关工作者优先；\n7. 对安全相关的法律法规有深厚兴趣并进行过相关研究者优先；\n8. 性格外向，具备良好的沟通协调能力。\n9、参加过黑客大赛者优先。",
+    "infos": "1. 负责公司产品及服务的安全测试和渗透测试；\n2. 负责安全漏洞修复的推进和考核；\n3. 负责跟客户进行安全漏洞的技术沟通与交流；\n4. 负责公司安全风险评估、合规差距分析、问题整改及审计支持；\n5. 负责安全相关规章制度与流程的制定与优化；\n6. 负责安全基线的制定与落实；\n7. 负责安全意识培训与法律宣贯；\n8. 负责与监管机构的联络和沟通；\n9. 负责支持客户方安全合规审计需求。\n10、安全合规性检查",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Nmap",
+        "安全审计",
+        "攻防",
+        "渗透测试",
+        "等保",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461594,
+    "job_name": "安全工程师（测试验证）-汽车",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、大学本科及以上学历；\n2、熟悉新能源车和高压零部件的基本工作原理和关键特性；\n3、工作踏实，优秀的沟通和协调能力，具有责任感和团队精神；\n4、具备体系思维。",
+    "infos": "1、建立并维护覆盖高压安全、道路测试安全等的综合安全管理体系；\n2、制定、修订和完善测试部各项安全管理制度、标准操作规程（SOP）和应急预案；\n3、规划并组织实施全员安全培训，定期组织消防演习、高压触电急救、车辆事故应急演练等；\n4、对部门各区域进行风险评估，危险源辨识工作，积极推广安全文化；\n5、完成实验室保密，用电安全，消防安全，EHS/5S等例行检查与整改等；\n6、完成实验室内部审核，外部审核及管理评审工作。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "应急响应"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 458885,
+    "job_name": "日常实习生-AI安全算法工程师-Qwen基础模型",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "1. 计算机、机器学习、人工智能、信息安全等相关专业，硕士及以上学历。\n2. 具有大模型安全对齐（Safety Alignment）、内容安全、对抗鲁棒性等方向的实践经验，熟悉 RLHF / DPO / Constitutional AI 等对齐技术。\n3. 精通 Python 及 PyTorch 等深度学习框架，具备扎实的工程能力，能够独立完成从数据构建、模型训练到在线部署的全链路工作。\n4. 具备优秀的对抗性思维与风险敏感度，能够从攻击者视角系统性地发现和评估模型安全隐患。\n加分项：\n1. 在 AI 安全、对抗攻击与防御、可信 AI 等方向有深入研究，曾在 NeurIPS、ICLR、ICML、ACL、USENIX Security、IEEE S&P 等顶级会议或期刊发表论文。\n2. 熟悉主流 Red Teaming 框架与方法论，有实际攻防对抗经验。\n3. 具备 Agent 安全、工具调用安全、多模态安全等新兴安全方向的研究或落地经验。\n4. 拥有知名安全相关开源项目贡献经历，或在 AI 安全社区具有较好的影响力。",
+    "infos": "千问（Qwen）是由阿里巴巴自主研发的超大规模语言模型，具备跨语言、跨任务的理解与生成能力。Qwen系列模型涵盖参数量从几百M到T级的基座大语言模型，并相继推出Qwen-VL、Qwen-Audio、Qwen-Omni、Qwen-Coder、Qwen-Image等系列模型。从多轮对话到代码生成，从逻辑推理到内容创作，从单一多模态到全模态统一理解生成，Qwen正在打造全球领先的全模态模型技术体系，推动AI在企业服务、开发者生态、个人用户等领域的深度应用，引领下一代人工智能的发展。\n随着大模型能力的飞速提升，AI 安全与对齐已成为决定模型能否负责任地服务社会的基石。本岗位将聚焦大模型安全对齐的核心技术挑战，从安全数据构建、安全奖励建模、对抗性红队测试到实时防护体系，全方位守护 Qwen 的安全底线，确保模型在释放强大能力的同时始终可控、可信、可靠。\n工作职责：\n1. 安全推理数据构建：设计并构建覆盖多语言、多模态、多场景的安全对齐训练数据体系，包括安全指令微调数据、偏好对比数据、对抗性攻防数据等，建立数据质量评估与迭代机制，为安全对齐提供高质量数据基础。\n2. 安全代答模型研发：研究并构建安全代答（Safe Refusal / Safe Response）模型，使模型在面对高风险请求时能够生成既安全又有帮助的回复，实现安全性与有用性的最优平衡，避免过度拒绝或生硬拒答。\n3. 前沿安全风险治理：深入研究 CBRN（化学、生物、放射性、核）等高危领域的安全防护策略，探索 Agent 场景下的安全风险（如工具滥用、权限越界、Prompt Injection、间接注入攻击等），构建系统化的风险识别与缓解方案。\n4. 安全评测与红队测试：建立自动化与人工相结合的安全评测体系，设计多维度、多层次的 Red Teaming 方案，覆盖越狱攻击、对抗性 Prompt、多轮诱导、多模态攻击等场景，持续发现模型安全盲区并驱动修复闭环。\n5. Guard 防护体系研发：设计并实现实时安全护栏（Guard）系统，包括输入过滤、输出检测、对话级风险拦截等模块，支持高并发、低延迟的在线安全防护，保障模型在生产环境中的安全运行。",
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "ACL",
+        "IDS/IPS",
+        "Python",
+        "攻防",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 305073,
+    "job_name": "【校】应用运维工程师",
+    "recruit_type": "校招",
+    "query": "运维工程师",
+    "requirements": "1. 2024年毕业，本科及以上学历，计算机、软件、网络工程等相关专业；\n2. 熟悉网络基础知识，了解TCP/IP协议；\n3. 熟悉Linux操作系统的配置和安装，熟悉基本的Shell命令；\n4. 了解监控系统，包括但不限于Zabbix，Prometheus；\n5. 了解Web服务，有一定的开发经验，熟悉至少一门编程语言，如：Python、Java、C#；\n6. 责任心强，具备良好的问题解决能力、沟通能力和团队合作意识。",
+    "infos": "1. 负责公司产品的运维工作，包括应用的部署上线、监控、问题跟进及处理；\n2. 根据监控及业务部门需求，响应报警处理，记录问题并改进系统；\n3. 配合研发团队进行系统平台软件的运维、调试及升级操作。\n4. 设计和开发自动化工具，简化日常运维任务，提高团队的生产力\n5. 参与应急事件响应，定位和解决故障，保障系统的稳定性和安全性。\n6. 协助撰写文档和知识库，记录系统配置、故障排除步骤和最佳实践。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "应急响应",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460926,
+    "job_name": "短距通信测试开发工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1、本科及以上学历，电子，通信，计算机等相关专业毕业生，具备无线通信相关专业知识；\n2、熟悉通信原理，信号系统，了解OFDM , MIMO等基础知识；\n3、有一定的编程基础和脚本开发能力；\n4、工作认真踏实，有良好的学习和沟通协调能力，以及团队合作精神。",
+    "infos": "岗位描述：\n1、负责参与解决方案产品中短距通信组件的测试执行，测试用例编写及评审；\n2、负责测试环境的搭建、针对业务产品进行功能和非功能测试；\n3、需要与芯片/软件/硬件上下游团队开展深入合作交流，进行问题的调试和分析；\n4、对芯片/软件问题进行跟踪分析和报告，推动问题及时合理地解决；\n5、汇总测试执行情况，编写各阶段测试报告；\n6、跟进协议演进，参与新协议测试分析及交付件落地",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Shell",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436499,
+    "job_name": "[实习]无线通信软件开发工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1.能够及时了解移动通信/GNSS领域的最新发展。熟悉无线通信和最新的无线技术和GNSS基带算法及导航定位算法;\n2.会使用C, C++, Python, C#等编程语言中的一种或者集中进行编程，了解基本操作系统原理优先;\n3.了解 5G/4G/3G/2G/WLAN/Bluetooth 通信相关标准与协议,了解数字信号处理及通信原理;\n4.具备3GPP通信协议背景，如NR / LTE / HSPA / UMTS / EVDO / CDMA / GPRS等优先；\n5.良好的英语沟通能力：必须能够用中英文撰写技术文件和文稿； 必须能够阅读无线应用标准和技术规范，适应全球化办公方式。",
+    "infos": "1.作为高通全球软件开发团队的一员，负责开发、集成、调试高通的通信/GNSS软件。并支持相关产品的商业化。负责实现及维护无线相关协议(5G/4G/3G/2G/WIFI/Bluetooth)/GNSS模块；\n2.负责高通平台上的通信/GNSS相关技术问题分析及解决；\n3.参与无线芯片流片，负责软件功能及协议实现，性能优化，故障分析及解决;4.分析用户需求，进行可行性分析、设计、开发、故障定位。\n请注意：除了牛客网简历投递外，请至高通招聘官网再次投递，以便后续的面试流程。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430161,
+    "job_name": "2026届校招-应用运维工程师（北京）(J14533)",
+    "recruit_type": "校招",
+    "query": "运维工程师",
+    "requirements": "1. 2026年毕业，本科及以上学历，计算机、软件、网络工程等相关专业；\n2. 熟悉网络基础知识，了解TCP/IP协议；\n3. 熟悉Linux操作系统的配置和安装，熟悉基本的Shell命令；\n4. 了解监控系统，包括但不限于Zabbix，Prometheus；\n5. 了解Web服务，有一定的开发经验，熟悉至少一门编程语言，如：Python、Java、C#；\n6. 责任心强，具备良好的问题解决能力、沟通能力和团队合作意识。",
+    "infos": "工作地点：北京\n1. 负责公司产品的运维工作，包括应用的部署上线、监控、问题跟进及处理；\n2. 根据监控及业务部门需求，响应报警处理，记录问题并改进系统；\n3. 配合研发团队进行系统平台软件的运维、调试及升级操作。\n4. 设计和开发自动化工具，简化日常运维任务，提高团队的生产力\n5. 参与应急事件响应，定位和解决故障，保障系统的稳定性和安全性。\n6. 协助撰写文档和知识库，记录系统配置、故障排除步骤和最佳实践。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "应急响应",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 451580,
+    "job_name": "信息技术部.数据安全治理处.数据治理岗(J17637)",
+    "recruit_type": "社招",
+    "query": "信息安全",
+    "requirements": "本科及以上学历，计算机、大数据及相关专业，3年以上工作经验，具备行业、监管数据治理经验者优先面试。",
+    "infos": "1.负责搭建数据监控指标体系，及时发现业务问题，高效诊断和分析，提示风险和机会；\n2.负责设计并落地核心指标，推进数据可视化，将常规报表落地平台；\n3.负责高效支持来自管理层等各方的数据和分析需求；\n4.能根据实际业务完成较深入的专项数据分析，并形成数据分析报告；\n5.完成领导交办的其他工作。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460779,
+    "job_name": "【快Star】高性能网络研发工程师",
+    "recruit_type": "实习",
+    "query": "网络工程师",
+    "requirements": "1、计算机、通信、自动化及相关专业的博士生或优秀硕士生，良好的表达沟通能力和团队协作精神，具备较强的目标驱动力和学习能力。\n2、牢固的数据结构与算法、操作系统、计算机网络等方面基础知识储备。\n3、熟练掌握至少一种编程语言，包括单不限于C/C++、Python、Golang等，熟悉Linux环境下的项目开发、测试与调试流程，具有定位复杂问题的经验。\n4、在高性能网络相关的技术领域中（拥塞控制算法、RDMA协议栈&amp;通信中间件、AI训练推理GPU集合通信等）具备至少一个深度参与的项目研发经验。\n5、加分项：在高性能网络相关的技术领域中，以第一作者在国际学术会议或期刊（SIGCOMM、NSDI、JSAC、TON等）发表过文章。",
+    "infos": "1、 负责大规模AI训练和推理场景的集合通信库、RDMA协议栈研发和调优。\n2、负责分布式存储等通算业务场景的RDMA协议栈、传输通信库及中间件的研发和调优。\n3、参与构建Lossy RDMA网络解决方案，以及相应拥塞控制算法的研发和调优。\n4、负责高性能网络前沿技术研究，结合未来实际应用场景，实现端到端高性能网络解决方案。",
+    "baseline": {
+      "edu": "博士",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460687,
+    "job_name": "网络研发工程师",
+    "recruit_type": "实习",
+    "query": "网络工程师",
+    "requirements": "1、本科及以上学历，计算机及相关专业；\n2、牢固的数据结构与算法、操作系统、计算机网络、计算机体系结构等方面基础知识储备；\n3、扎实的编程功底，熟练掌握C/C++/Golang/Java等至少一种编程语言；\n4、良好的团队协作和沟通能力，强烈的自驱意识；\n5、有网络系统领域的相关项目实践或实习经验的优先考虑。",
+    "infos": "1、负责白盒交换机系统研发；\n2、负责网关系统研发，包括L4层负载均衡网关、VxLan网关、流量调度网关、安全网关等；\n3、负责虚拟（容器）网络系统研发；\n4、负责高性能网络（RDMA/高性能用户态协议栈）系统研发；\n5、负责网络监控、遥测（Telemetry/INT）、故障诊断、可视化、网络大数据平台研发；\n6、负责网络SDN控制器、自动化及IBN平台研发；\n7、负责光传输网络管控平台及T-SDN研发。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "SDN",
+        "交换机",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469847,
+    "job_name": "2027校招-无线网络工程师-南京",
+    "recruit_type": "实习",
+    "query": "网络工程师",
+    "requirements": "You will bring\n• Education: Master's degree in Telecommunication, Computer Science, Computer Networking etc...\n• Good knowledge on telecommunication theory. Familiar with wireless related theoretical knowledge, have a certain understanding of 4G LTE and 5G SA/NSA network architecture, interfaces, and protocols\n• Skilled in using the Linux operating system. Good understanding on TCP/IP, have solving capabilities\n• Mastering the use of scripting languages such as Shell, Python, and SQL is preferred\n• Basic knowledge on Machine Learning and Artificial Intelligence (ML & AI) technologies\n• Basic knowledge on data analytics concept and technology\n• Basic knowledge on RedCap.\n• Strong communication, presentation, and negotiation skills as well as organizational and planning skills\n• Strong learning, passion for applying new technologies, good at thinking and summarizing, proactive work attitude\n• Can independently provide technical services to customer and meet customer expectation\n• Proficiency in English listening, speaking, reading, and writing\nWhy join Ericsson?\nAt Ericsson, you´ll have an outstanding opportunity. The chance to use your skills and imagination to push the boundaries of what´s possible. To build never seen before solutions to some of the world’s toughest problems. You´ll be challenged, but you won’t be alone. You´ll be joining a team of diverse innovators, all driven to go beyond the status quo to craft what comes next.",
+    "infos": "5G RAN Integration Engineer\nAbout this opportunity\nThe work area is at the forefront of 5G RAN technology, providing customer with fast deployment，technical support and service delivery for 5G network. As a support engineer, the candidate needs to have extensive expertise in communication and IT, master the software and hardware knowledge of related products, and knowledge of data communication network. The candidate should also have strong learning ability and can adapt to the rapid development of communication technology quickly and flexibly. The support engineering daily contact is mainly the technical staff of the operator, as well as the service manager and service engineer within the company's service delivery department. Candidate also needs to agree with sales, R&D, third-party service providers and local government. Can adapt to frequent and urgent domestic and international business trips. The candidate should have strong communication skills, be able to communicate and collaborate smoothly with colleagues, customers and third-party suppliers.\nWhat you will do\n• Support customer to fast deploy 5G RAN solution\n• Handle customer questions and provide technical report\n• Telecom network failure analysis and processing\n• Assist Ericsson R&D for problem tracking, analysis and resolution\n• Emergency fast recovery\n• Software upgrade management\n• Customer communication and training\n• Develop trouble shooting algorithm and integrate in Ericsson AI/ML platform",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "NAT",
+        "Python",
+        "Shell",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465122,
+    "job_name": "开发工程师（安全项目方向）-深圳-27届校招(J10795)",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1.本科及以上学历，计算机、网络安全、信息安全、软件工程、电子信息等相关专业优先，其他专业不限。\n2.具备扎实的计算机网络、Web安全、应用安全基础知识，精通互联网安全、网络安全核心原理，熟悉各类常见安全漏洞、攻击机制与防御体系。\n3.了解人工渗透测试基础流程与核心方法，熟练掌握各类Web漏洞、APP安全漏洞的检测、验证与修复校验方式。\n4.了解APP安全检测、网络安全检测、互联网安全防护、抗D防护类产品的整体技术架构与核心功能模块，精通安全扫描、风险检测、合规校验、漏洞审计等产品核心业务逻辑，具备安全产品功能开发、能力迭代、性能优化的专业认知。\n5.掌握前后端开发语言与开发逻辑，具备全栈开发能力，能够依托网络安全、应用安全技术原理，独立或参与完成安全产品的开发、调试、迭代与性能优化工作。\n6.对网络安全、安全产品研发领域具备浓厚兴趣，拥有极强的技术钻研精神、问题解决能力和项目落地思维。\n7.了解 DDoS 常见攻击类型（如 SYN Flood、UDP Flood、HTTP Flood、CC 攻击等）的攻击原理及防御手段，对 Netflow 流量处理、流量检测、异常流量识别等技术有一定认知者优先。\n8.了解SAST静态应用安全检测、DAST动态应用安全检测核心原理与技术逻辑，了解代码漏洞扫描、动态流量检测、漏洞识别、风险研判等能力者优先；\n9.政治素质好，遵守纪律，品行端正，爱岗敬业。\n岗位亮点：\n»公司信息：中国移动控股子公司，国有控股企业，深耕行业20余年；\n»绿色通道：毕业生专属的薪酬调整和独立的晋升发展绿色通道，1V1导师配置；\n»七险二金：社保、公积金(按12%缴纳)、补充医疗险、商业重疾&意外险、医疗基金；\n»综合补贴：含生活补贴800元/月、午餐补贴660元/月、话费补贴130元/月；\n»住房福利：入职前三年，每月发放3000元安家补贴；\n»节日礼金：每逢元旦、劳动节、国庆节、春节，发放1000元节日礼金；\n»奖金福利：年终奖金、绩效奖金、项目奖金、评优奖金等奖金激励；\n»兴趣社团：篮球/足球/瑜伽/游泳/技术交流等俱乐部，定期组织活动比赛和户外拓展、团建活动；\n»其他福利：周末双休、年度体检、出差补贴、带薪年假、带薪病假、校招生专属带薪过渡假、工会福利、健康小屋、公司食堂、生日会礼物等节假日礼物礼金；\n»岗位地点：深圳市南山区粤海街道科技园社区科发路3号中电长城大厦，周边饮食娱乐配套丰富。",
+    "infos": "主要负责网络安全、应用安全、抗DDoS类安全产品的研发、功能迭代与性能优化工作，依托全栈开发能力完成产品调试、升级与优化，全方位支撑网络安全产品商业化落地、场景化落地与持续迭代升级。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "安全审计",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 402054,
+    "job_name": "运维工程师",
+    "recruit_type": "社招",
+    "query": "运维工程师",
+    "requirements": "1、大专及以上学历，计算机、网络工程等相关专业优先，可接受应届毕业生，有相关经验工作者优先；\n2、熟悉常见的网络设备品牌和产品，具备一定的网络设备故障处理经验；\n3、具备一定的系统集成和网络调试技能，能够理解和使用各种网络设备和维护工具；",
+    "infos": "岗位职责：\n1、负责相关故障、疑难问题排查处理，编制汇总故障、问题，定期提交汇总报告，解决问题；\n2、对技术故障进行分析，并提出解决问题的建议或办法；\n3、对系统进行日常维护及提供相应的技术支持，确保系统网络的性能、稳定性和安全，并进行网络调整。\n4、服从领导安排和调动。",
+    "baseline": {
+      "edu": "大专",
+      "work_year": "应届",
+      "skills": [
+        "网络排障"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475056,
+    "job_name": "【2027】渗透测试工程师",
+    "recruit_type": "实习",
+    "query": "网络安全",
+    "requirements": "1、硕士及以上学历，软件工程、信息安全和网络安全专业方向，有相关实践经验或证书者优先；\n2、掌握计算机基础知识，熟悉C++/Java等编程语言，熟悉信息安全等级保护知识，掌握Loadrunner、Jmeter等测试工具，有信息系统测试经验者优先；\n3、有软件工程、网络安全等领域行业背景，熟悉软件工程管理和测试流程。掌握WEB渗透手法（如SQL注入、XSS、文件上传、文件包含、命令执行等）；\n4、熟练掌握各种渗透工具并对其原理有深入了解（如Burpsuite、sqlmap、appscan、AWVS、nmap、MSF、cobalt strike等）；在Web应用安全、移动APP安全、数据安全、主机系统安全、网络安全、密码技术、攻击检测与防御等方面有较深入研究者优先；\n5、具有丰富的安全攻防、渗透测试实战经验、可独立完成渗透测试，有等保及风险评估等网络安全领域相关工作经验者或证书者优先。",
+    "infos": "根据软件测评项目任务要求和分工，明确项目测评目标，编写网络安全测试方案，搭建测试环境，对系统、网络、WEB应用、移动应用等进行安全风险评估、安全测试、渗透性测试、漏洞扫描等，出具网络安全测试报告；分析安全漏洞、安全攻防技术，研究并引入新等安全测试技术、方法和工具并参与安全测试规范制定。",
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "攻防",
+        "渗透测试",
+        "漏洞扫描",
+        "等保"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 423879,
+    "job_name": "系统运维开发工程师开发工程师System DevOps Engineer",
+    "recruit_type": "社招",
+    "query": "网络运维",
+    "requirements": "职位要求\n1.\t熟悉Linux操作系统，熟悉python开发语言或ruby、MySQL\n2.\t熟悉Docker后端开发语言熟悉C++\n3.\t对服务器部署、网络架构搭建、硬件集成、VM虚拟化等相关工作经历者优先考虑\n4.\t对金融市场有一定的了解和理解，懂技术和交易方面的术语，有不断学习的渴望\n素质要求\n1.\t全日制本科以上学历，计算机相关专业\n2.\t较强的沟通能力，积极参与团队讨论和分享\n3.\t有责任心、结果导向，具备同时处理多项任务的能力\n4.\t良好的中英文沟通技巧\n5.\t有系统运维实践经验者优先考虑",
+    "infos": "此职位负责公司国内交易运维过程，防范风险，及时发现问题，并与客户进行有效沟通，提供必要的技术支持。及时掌握市场变化并向交易员提供最新的市场信息。负责日常运维、研发和维护。\n岗位职责\n1.\t负责服务器和网络管理及系统优化工作\n2.\t负责数据平台管理和维护\n3.\t负责运维和测试脚本开发\n4.\t负责系统上线和更新，系统日常运维监控，内核升级，安全事件处理等",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络监控",
+        "虚拟化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475731,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "岗位要求\n1. 开发方向：熟练掌握Java / C++ / C / Python / GO至少一门编程语言；熟悉微服务、ORM、大数据等至少一类开发框架；熟悉Linux操作系统与Shell编程，了解容器、集群调度技术；掌握分布式、高并发系统设计思想，编码规范良好，可独立完成功能开发与故障排查。\n2. 算法方向：扎实掌握数据结构与基础算法知识，熟悉软件算法或通信算法原理；具备算法建模、仿真验证能力，了解算法工程化全流程；能够基于业务指标完成算法调优，定位并解决算法性能问题；有算法项目实践经历优先。\n3. 大模型方向：熟练使用PyTorch、MindSpore、TensorFlow其中至少一种AI开发框架；理解大模型微调、后训练、强化学习、数据清洗等技术；掌握大模型评测方法，了解多模态、端侧大模型技术；有模型调优、推理部署实践经验优先。\n4. Agent应用方向：熟悉Agent基础架构，理解工具调用、记忆管理、任务规划等核心机制；拥有基于大模型开发Agent相关项目经验优先；可以结合业务完成Agent方案设计与开发调试；具备较强问题拆解能力，能够优化Agent任务完成质量。\n通用要求\n计算机、软件工程、电子信息、自动化等相关专业；具备良好团队协作与沟通能力，主动关注AI与软件前沿技术；逻辑思维清晰，拥有较强问题分析与解决能力。\n工作地点：上海、东莞、西安、南京、武汉、深圳、北京、杭州、成都等",
+    "infos": "背景介绍\n随着智能时代到来，行业数字化加速推动网络自动化、智能化演进。公共开发部依托全栈AI与算网存（算力、网络、存储）融合创新优势，打造自动驾驶网络ADN、企业运维产品与解决方案；构建ICT软件公共能力，建设嵌入式、云化、AI与大数据软件能力平台，做强软件生态，支撑ICT商业成功。部门将AI、大数据、云计算融入下一代智能软件系统，汇聚千人研发团队、数百位技术专家与全球研究所资源，锻造软件、算法、AI核心研发力量，致力于让智能联接触手可及，实现网络自动驾驶。\n岗位职责\n1. 开发方向：参与ICT领域软件系统的设计与开发，负责通用软件、嵌入式软件、云服务相关模块编码实现，完成数据库、操作系统、编译器相关业务功能开发；搭建微服务、大数据业务组件，对接底层算力、网络、存储资源，保障分布式、高并发场景下系统稳定运行，完成单元测试与版本迭代，为上层AI业务提供可靠底座支撑。\n2. 算法方向：承担软件算法、通信算法的设计、仿真验证与工程落地工作；结合业务场景开展算法选型、原型实现与效果调优，完成算法指标评估，定位性能瓶颈并迭代优化；对接底层算力底座，解决算法运行效率、资源开销等问题，为大模型研发、Agent智能应用输出基础算法能力。\n3. 大模型方向：参与多模态大模型、端侧大模型的研发工作，负责大模型数据处理、后训练、强化学习、模型评测等关键环节；开展前沿技术调研，完成模型微调、适配与推理部署优化；挖掘大模型在网络、企业运维等ICT场景的业务价值，推动大模型能力在业务系统落地应用。\n4. Agent应用方向：开展智能Agent技术研究与业务落地，基于大模型底座搭建Agent业务应用；设计实现Agent规划推理、工具调用、记忆交互等核心能力，完成Agent模块开发与联调；面向网络自动化、智能运维场景，迭代Agent任务执行逻辑，实现业务环境下自主理解、自主决策、自主执行的智能能力。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络排障",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 463665,
+    "job_name": "(2027届秋招)Java后台开发工程师-帐号/支付/安全/秩序平台",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "1、2027届本科及以上学历，计算机、数学等相关专业；\n2、熟悉Java语言，熟悉多线程编程、网络编程，理解Java虚拟机等知识，熟悉常用的数据结构和数据分析方法，了解常用的算法；\n3、熟悉一些常用的开源框架，如Spring Boot/Cloud、Mybatis、Kafka等，懂单元测试，了解前端相关知识；\n4、能熟练使用MySQL数据库、Redis缓存等，了解大数据相关知识、能使用Hive进行数据分析、Flink实时计算等；\n5、英语四级及以上水平，有相关领域经验，了解分布式协议与构架、低代码开发，风控算法，大模型应用等技术的优先考虑；\n6、有一定沟通协调能力、动手创新能力及团队合作精神，并有持续的学习意识。",
+    "infos": "岗位职责：\n1、负责帐号/支付/活动等业务的风控相关模块的设计、算法的迭代、日常业务数据提取和分析等；\n2、完成风控工程的软件设计与开发工作，对代码质量和进度负责等。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 461713,
+    "job_name": "应用安全工程师",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "任职要求：\n1. 本科及以上在读，计算机、信息安全、网络空间安全等相关专业优先；\n2. 熟悉常见 Web安全漏洞原理（OWASP Top 10、逻辑漏洞等）、利用方式、修复方法；\n3. 至少掌握一门编程语言（Python/Go/Java），具备脚本编写与工具开发能力，对AI Coding有深入实践者优先；\n4. 了解主流安全工具（Burp Suite、MITM Proxy、Nmap 等）的使用；\n5. 对 AI/LLM 安全方向有兴趣，对提示词注入、Agent安全领域等方向有研究者优先；\n6. 有 CTF 竞赛经验或公开漏洞提交记录者优先；\n7. 自驱、好奇心强，善于主动学习新领域知识。",
+    "infos": "岗位职责：\n1. 参与公司业务系统的安全评估，包括安全设计评审、威胁建模、第三方组件风险分析等；\n2. 对 Web/移动端应用进行渗透测试与安全测试，输出报告并推动漏洞修复闭环；\n3. 参与 SRC 漏洞审核工作，对外部提交的安全漏洞进行验证、评级与跟踪处理；\n4. 参与应用安全 AI 赋能建设，探索利用 LLM/Agent 提升DevSecOps效率和能力的工程化方案。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "Python",
+        "Shell",
+        "渗透测试"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436501,
+    "job_name": "[实习]无线通信研发测试工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1.熟悉无线通信和最新的无线技术，比如5G/LTE技术等, 物理层更优。；\n2.熟悉编程语言和脚本语言，C, C++, Python优先；\n3.方向一，三，六，了解TCP/IP协议或Linux，Android系统的优先；\n4.良好的英语（口语、书面）沟通能力。",
+    "infos": "方向一：5G/4G Modem互操作/一致性/功能/性能系统级测试和问题分析,功耗芯片级的分解测试以及modem功耗性能优化工作,功耗竞品分析\n方向二：RF射频校准，综测，天线测试和问题分析\n方向三：WLAN/BT一致性/功能/性能系统级测试和问题分析\n方向四：基于GNSS和惯导等定位技术功能/性能系统级测试和问题分析\n方向五：ARM芯片数据安全以及安全架构测试开发\n方向六：基于智能车内以太网数据传输系统级测试和问题分析\n对于申请定位测试工程师职位，熟悉无线通信技术或者无线定位技术两者其一皆可，无线定位技术包括卫星定位/惯性导航/5G定位等；\n请注意：除了牛客网简历投递外，请至高通招聘官网再次投递，以便后续的面试流程。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475219,
+    "job_name": "运维实习生（DBA方向）",
+    "recruit_type": "校招",
+    "query": "IT运维",
+    "requirements": "● 本科及以上学历。\n● 熟悉 MySQL 原理、主从复制、备份恢复及高可用方案，具备生产环境运维经验。\n● 熟悉 SQL 优化、索引设计、事务及锁机制，能够独立排查常见故障。\n● 熟悉 Linux，掌握 Python 或 Shell，具备自动化运维能力。\n● 能使用 AI 助手辅助工作，并核验输出结果，注意数据安全。\n● 责任心强、沟通良好，能够配合值班及应急响应。\n加分项\n● 有大规模 MySQL 或云数据库运维经验。\n● 有 Kubernetes、自动化运维、监控告警或数据库平台建设经验。\n● 有 AI 工具应用于数据库运维的实际案例。",
+    "infos": "● 负责 MySQL 日常运维、监控、备份恢复及高可用建设。\n● 负责 SQL 审核、性能优化、故障排查及数据库迁移升级。\n● 推动数据库运维自动化，结合 AI 工具提升 SQL 分析、故障诊断和脚本开发效率。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络排障",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465125,
+    "job_name": "开发工程师（安全项目方向）-北京-27届校招（15k-25k）(J10796)",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1.本科及以上学历，计算机、网络安全、信息安全、软件工程、电子信息等相关专业优先，其他专业不限。\n2.具备扎实的计算机网络、Web安全、应用安全基础知识，精通互联网安全、网络安全核心原理，熟悉各类常见安全漏洞、攻击机制与防御体系。\n3.了解人工渗透测试基础流程与核心方法，熟练掌握各类Web漏洞、APP安全漏洞的检测、验证与修复校验方式。\n4.了解APP安全检测、网络安全检测、互联网安全防护、抗D防护类产品的整体技术架构与核心功能模块，精通安全扫描、风险检测、合规校验、漏洞审计等产品核心业务逻辑，具备安全产品功能开发、能力迭代、性能优化的专业认知。\n5.掌握前后端开发语言与开发逻辑，具备全栈开发能力，能够依托网络安全、应用安全技术原理，独立或参与完成安全产品的开发、调试、迭代与性能优化工作。\n6.对网络安全、安全产品研发领域具备浓厚兴趣，拥有极强的技术钻研精神、问题解决能力和项目落地思维。\n7.了解 DDoS 常见攻击类型（如 SYN Flood、UDP Flood、HTTP Flood、CC 攻击等）的攻击原理及防御手段，对 Netflow 流量处理、流量检测、异常流量识别等技术有一定认知者优先。\n8.了解SAST静态应用安全检测、DAST动态应用安全检测核心原理与技术逻辑，了解代码漏洞扫描、动态流量检测、漏洞识别、风险研判等能力者优先；\n9.政治素质好，遵守纪律，品行端正，爱岗敬业。\n岗位亮点：\n»公司信息：中国移动控股子公司，国有控股企业，深耕行业20余年；\n»绿色通道：毕业生专属的薪酬调整和独立的晋升发展绿色通道，1V1导师配置；\n»七险二金：社保、公积金(按12%缴纳)、补充医疗险、商业重疾&意外险、医疗基金；\n»综合补贴：含生活补贴800元/月、午餐补贴660元/月、话费补贴130元/月；\n»住房福利：入职前三年，每月发放3000元安家补贴；\n»节日礼金：每逢元旦、劳动节、国庆节、春节，发放1000元节日礼金；\n»奖金福利：年终奖金、绩效奖金、项目奖金、评优奖金等奖金激励；\n»兴趣社团：篮球/足球/瑜伽/游泳/技术交流等俱乐部，定期组织活动比赛和户外拓展、团建活动；\n»其他福利：周末双休、年度体检、出差补贴、带薪年假、带薪病假、校招生专属带薪过渡假、工会福利、健康小屋、公司食堂、生日会礼物等节假日礼物礼金；\n»岗位地点：北京市丰台区汉威国际广场，周边饮食娱乐配套丰富。",
+    "infos": "主要负责网络安全、应用安全、抗DDoS类安全产品的研发、功能迭代与性能优化工作，依托全栈开发能力完成产品调试、升级与优化，全方位支撑网络安全产品商业化落地、场景化落地与持续迭代升级。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "安全审计",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 444497,
+    "job_name": "功能安全工程师",
+    "recruit_type": "社招",
+    "query": "安全工程师",
+    "requirements": "1.硕士及以上学历，计算机、车辆工程、自动化或人工智能相关专业；\n2两年以上汽车行业功能安全分析与设计或开发经验；\n3.熟练掌握功能安全（ISO 26262）和预期功能安全（SOTIF）执行流程；\n4.熟练掌握FMEA和FTA 分析方法，并具备两年及以上分析经验；\n5.熟悉自动驾驶系统软硬件架构，以及感知、规划、控制原理；\n6.自我驱动，思路清晰，有良好的沟通能力和团队协作能力；",
+    "infos": "1、负责建设和完善功能安全流程制度；\n2、负责整体功能安全架构设计与安全方案设计；\n3、负责整体安全实施方案评审；\n4、负责安全事故牵头调查与整改措施制定，并推动措施实施，与效果验证；\n5、负责产品功能安全持续优化与提升；",
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 101663,
+    "job_name": "车辆安全控制工程师",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1/具备车辆背景\n2/软件或者硬件开发背景\n3/嵌入式软件或者硬件设计背景\n4/模型开发经验",
+    "infos": "1/智能驾驶车辆设计方案开发；\n包含：系统开发，软件和硬件开发",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 477355,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1.2027 届全日制硕士及以上学历应届毕业生，专业基础扎实，学业成绩优良\n2.具备良好的沟通表达能力与团队协作精神，有跨部门协作潜力\n3.主动进取、视野开阔，勇于接受挑战，具备较强的执行力与结果导向意识",
+    "infos": "岗位方向：芯片设计、芯片验证、通信算法、处理器设计、物理层软件、硬件开发、嵌入式软件、EDA 设计、软件开发、AI大模型开发\n专业需求方向：包括但不限于信息与通信工程、通信工程、信号与信息处理、人工智能、计算机科学与技术、计算机系统结构、软件工程、电子科学与技术、集成电路工程、微电子学与固\n体电子学、控制科学与工程、信息管理与信息系统等相关专业",
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 174797,
+    "job_name": "运维交付工程师（校招）（实习）",
+    "recruit_type": "校招",
+    "query": "信息安全",
+    "requirements": "岗位要求：\n1.2023届本科及以上学历，计算机相关专业优先；\n2.了解操作系统基本原理、以及linux系统操作命令；\n3.了解数据库、数据通信等、中间件相关知识，比如路由交换协议、sql等；\n4.沟通和学习能力较好，有一定的抗压能力；\n5.有计算机相关证书者优先，比如redhat等。",
+    "infos": "岗位职责：\n1.负责公司产品或解决方案的交付工作；\n2.负责基于客户业务和安全需求，设计和制定项目技术实施方案；\n3.负责技术方案的顺利交付，解决项目交付中的技术问题；\n4.负责产品的稳定运行，面向客户定期开展关键时刻巡检工作；",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "路由交换"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 429351,
+    "job_name": "SRE运维研发实习生",
+    "recruit_type": "校招",
+    "query": "IT运维",
+    "requirements": "1. 2026届本科及以上学历在读，计算机、通信、数学等相关专业优先\n2. 深入理解Linux操作系统；具备较好的计算机网络和体系结构基础\n3. 熟练掌握C/C++/Python/Go/Shell等至少一种主流编程语言\n4. 良好的逻辑思维和分析能力，热衷于解决问题、追求极致\n5. 强烈的责任心、进取心、团队合作精神和Ownership\n具有以下条件者优先：\n1. 有大规模分布式程序设计开发经验\n2. 熟悉TCP/IP、HTTP/HTTPS等网络协议，精通Socket网络编程，有网络故障的Trace能力",
+    "infos": "负责大规模分布式系统及各类在线服务可靠、稳定、高效运行\n1. 参与在线系统和各类产品架构设计，主导服务可靠性相关自动化系统的实现，满足严格的质量与效率要求\n2. 参与国内外整体机房建设，为产品用户提供最优质的接入与使用体验布局\n3. 设计研发服务运维解决方案，包括网站加速、持续交付、容量管理、弹性计算、故障分析、流量分配、性能调优等\n4.关注业界前沿技术动态，负责大规模流量接入系统的优化，演进和新接入技术探索和应用\n5. 关注业界相关技术动态，对齐混部技术方向（Docker等)），贡献与引领业界技术趋势\n6. 使用AI技术解决超大规模互联网应用运维问题",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "安全运营",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365763,
+    "job_name": "软件测试工程师（云计算）",
+    "recruit_type": "社招",
+    "query": "云计算工程师",
+    "requirements": "1、掌握相关自动化测试框架，具备自动化脚本能力，熟练使用常用脚本语言；\n2、全日制统招本科及以上学历；",
+    "infos": "1、承担工业软件云aPaas解决方案测试验证，包括功能测试，自动化执行，标准化质量评估，以满足上线要求。\n2、承担工业软件云aPaas平台的DFX测试工作，聚焦解决方案层面的用户体验、性能测试、可靠性、可服务性、安全测试，看护版本DFX质量。\n3、主动进行版本改进识别并落地，不断提升版本测试效率。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475737,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "岗位要求\n1. 开发方向：熟练掌握Java / C++ / C / Python / GO至少一门编程语言；熟悉微服务、ORM、大数据等至少一类开发框架；熟悉Linux操作系统与Shell编程，了解容器、集群调度技术；掌握分布式、高并发系统设计思想，编码规范良好，可独立完成功能开发与故障排查。\n2. 算法方向：扎实掌握数据结构与基础算法知识，熟悉软件算法或通信算法原理；具备算法建模、仿真验证能力，了解算法工程化全流程；能够基于业务指标完成算法调优，定位并解决算法性能问题；有算法项目实践经历优先。\n3. 大模型方向：熟练使用PyTorch、MindSpore、TensorFlow其中至少一种AI开发框架；理解大模型微调、后训练、强化学习、数据清洗等技术；掌握大模型评测方法，了解多模态、端侧大模型技术；有模型调优、推理部署实践经验优先。\n4. Agent应用方向：熟悉Agent基础架构，理解工具调用、记忆管理、任务规划等核心机制；拥有基于大模型开发Agent相关项目经验优先；可以结合业务完成Agent方案设计与开发调试；具备较强问题拆解能力，能够优化Agent任务完成质量。\n通用要求\n计算机、软件工程、电子信息、自动化等相关专业；具备良好团队协作与沟通能力，主动关注AI与软件前沿技术；逻辑思维清晰，拥有较强问题分析与解决能力。\n工作地点：上海、东莞、西安、南京、武汉、深圳、北京、杭州、成都等",
+    "infos": "背景介绍\n随着智能时代到来，行业数字化加速推动网络自动化、智能化演进。公共开发部依托全栈AI与算网存（算力、网络、存储）融合创新优势，打造自动驾驶网络ADN、企业运维产品与解决方案；构建ICT软件公共能力，建设嵌入式、云化、AI与大数据软件能力平台，做强软件生态，支撑ICT商业成功。部门将AI、大数据、云计算融入下一代智能软件系统，汇聚千人研发团队、数百位技术专家与全球研究所资源，锻造软件、算法、AI核心研发力量，致力于让智能联接触手可及，实现网络自动驾驶。\n岗位职责\n1. 开发方向：参与ICT领域软件系统的设计与开发，负责通用软件、嵌入式软件、云服务相关模块编码实现，完成数据库、操作系统、编译器相关业务功能开发；搭建微服务、大数据业务组件，对接底层算力、网络、存储资源，保障分布式、高并发场景下系统稳定运行，完成单元测试与版本迭代，为上层AI业务提供可靠底座支撑。\n2. 算法方向：承担软件算法、通信算法的设计、仿真验证与工程落地工作；结合业务场景开展算法选型、原型实现与效果调优，完成算法指标评估，定位性能瓶颈并迭代优化；对接底层算力底座，解决算法运行效率、资源开销等问题，为大模型研发、Agent智能应用输出基础算法能力。\n3. 大模型方向：参与多模态大模型、端侧大模型的研发工作，负责大模型数据处理、后训练、强化学习、模型评测等关键环节；开展前沿技术调研，完成模型微调、适配与推理部署优化；挖掘大模型在网络、企业运维等ICT场景的业务价值，推动大模型能力在业务系统落地应用。\n4. Agent应用方向：开展智能Agent技术研究与业务落地，基于大模型底座搭建Agent业务应用；设计实现Agent规划推理、工具调用、记忆交互等核心能力，完成Agent模块开发与联调；面向网络自动化、智能运维场景，迭代Agent任务执行逻辑，实现业务环境下自主理解、自主决策、自主执行的智能能力。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络排障",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 109735,
+    "job_name": "安全服务经理",
+    "recruit_type": "社招",
+    "query": "网络安全",
+    "requirements": "1、具有乙方安全厂商安全服务业务管理经验者优先；\n2、具有3年以上乙方安全服务项目经验，1年以上团队管理工作经验。",
+    "infos": "1、 负责安服项目过程中的客户沟通反馈、进度控制、风险管理及解决方案输出；\n2、 负责安服团队工作分配，规范部门项目管理流程；\n3、 把控团队服务质量，实现项目高质量交付；\n4、 提升团队人员个人能力，包括但不限于技术培训，技术考核，技术分享；\n5、 参与安全服务体系的创新工作。；\n6、熟悉OWASP TOP 10攻击原理；\n7、具备应急响应和处置经验；\n8、良好的报告编写和团队沟通能力；\n9、熟悉安全服务业务（漏洞扫描、渗透测试、风险评估、安全评估、安全培训、代码审计、应急响应、网络安保等）服务内容及流程。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "3-5年",
+      "skills": [
+        "安全审计",
+        "应急响应",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460901,
+    "job_name": "无线通信物理层软件工程师",
+    "recruit_type": "实习",
+    "query": "通信工程师",
+    "requirements": "1.通信/信号处理/电子/计算机/软件工程等相关专业本科及以上学历；\n2.掌握C/C++/Python/汇编等编程语言；\n3.有无线通信软件开发经验者优先；\n4.具有ARM/DSP开发经验、嵌入式软件开发经验者优先；\n5.需要能够熟练阅读英文资料；\n6.积极主动、较强的学习/沟通能力、团队协作能力。",
+    "infos": "负责4G/5G物理层子系统/射频子系统方案设计,软件设计,实现与测试。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465422,
+    "job_name": "2027校招-无线网络工程师-广州",
+    "recruit_type": "实习",
+    "query": "网络工程师",
+    "requirements": "You will bring\n• Education: Bachelor degree or above in Telecommunication, Computer Science, Computer Networking etc...\n• Good knowledge on telecommunication theory. Familiar with wireless related theoretical knowledge, have a certain understanding of 4G LTE and 5G SA/NSA network architecture, interfaces, and protocols\n• Skilled in using the Linux operating system. Good understanding on TCP/IP, have solving capabilities\n• Mastering the use of scripting languages such as Shell, Python, and SQL is preferred\n• Basic knowledge on Machine Learning and Artificial Intelligence (ML & AI) technologies\n• Basic knowledge on data analytics concept and technology\n• Basic knowledge on RedCap.\n• Strong communication, presentation, and negotiation skills as well as organizational and planning skills\n• Strong learning, passion for applying new technologies, good at thinking and summarizing, proactive work attitude\n• Can independently provide technical services to customer and meet customer expectation\n• Proficiency in English listening, speaking, reading, and writing\nWhy join Ericsson?\nAt Ericsson, you´ll have an outstanding opportunity. The chance to use your skills and imagination to push the boundaries of what´s possible. To build never seen before solutions to some of the world’s toughest problems. You´ll be challenged, but you won’t be alone. You´ll be joining a team of diverse innovators, all driven to go beyond the status quo to craft what comes next.",
+    "infos": "5G RAN Integration Engineer\nAbout this opportunity\nThe work area is at the forefront of 5G RAN technology, providing customer with fast deployment，technical support and service delivery for 5G network. As a support engineer, the candidate needs to have extensive expertise in communication and IT, master the software and hardware knowledge of related products, and knowledge of data communication network. The candidate should also have strong learning ability and can adapt to the rapid development of communication technology quickly and flexibly. The support engineering daily contact is mainly the technical staff of the operator, as well as the service manager and service engineer within the company's service delivery department. Candidate also needs to agree with sales, R&D, third-party service providers and local government. Can adapt to frequent and urgent domestic and international business trips. The candidate should have strong communication skills, be able to communicate and collaborate smoothly with colleagues, customers and third-party suppliers.\nWhat you will do\n• Support customer to fast deploy 5G RAN solution\n• Handle customer questions and provide technical report\n• Telecom network failure analysis and processing\n• Assist Ericsson R&D for problem tracking, analysis and resolution\n• Emergency fast recovery\n• Software upgrade management\n• Customer communication and training\n• Develop trouble shooting algorithm and integrate in Ericsson AI/ML platform",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "NAT",
+        "Python",
+        "Shell",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 456859,
+    "job_name": "【2027届秋招】运维开发工程师",
+    "recruit_type": "社招",
+    "query": "运维工程师",
+    "requirements": "1、本科及以上学历，计算机相关专业优先，对运维或SRE有浓厚兴趣；\n2、了解Linux/Unix系统基础操作，对网络、文件存储有基本认识，愿意深入学习Web相关技术（如DNS、LVS、HTTP协议等）；\n3、具备Shell或Python基础编程能力，有脚本编写经验者优先；\n4、对Web架构和高可用性有一定了解，有开发或项目经验者更佳；\n5、对运维自动化、云原生、K8s、CI/CD等方向有学习热情或初步实践经验者优先；\n6、能够使用常见开源工具协助完成基础服务搭建与维护；\n7、具备良好的沟通能力和团队协作意识，愿意积极与团队共同解决问题；\n8、有较强的学习能力，能快速适应多变的技术环境，对新技术敏感且充满好奇；\n9、责任心强，能合理管理任务优先级，并在指导下高效完成工作。",
+    "infos": "1、协助完成业务的部署、配置、监控等日常运维工作，保障系统稳定运行；\n2、参与线上业务版本发布、故障响应与基础问题排查；\n3、在指导下参与运维流程的优化与自动化脚本/工具的初步开发；\n4、协助维护k8s、监控、日志等基础设施；\n5、参与平台服务架构的辅助性工作和文档整理，学习提升服务可靠性及安全性；\n6、与开发团队协作，参与持续集成和持续部署（CI/CD）流程的实践与优化；\n7、在团队指导下编写和维护部分运维文档与流程说明。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "DNS",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 470634,
+    "job_name": "资深运维工程师-服务网格&容器平台 (MJ001801)",
+    "recruit_type": "社招",
+    "query": "运维工程师",
+    "requirements": "1. 统招本科及以上学历，6年以上运维工作经验，其中至少3年以上Istio服务网格生产环境管理经验。\n2. 深入理解Istio核心组件（Istiod、Envoy Proxy）和工作原理，熟悉流量管理、可观测性、安全机制的配置与实践。\n3. 精通Kubernetes，具备大规模K8s集群部署、运维和排障经验，熟悉CNI、CSI、Ingress等核心概念。\n4. 熟练使用Terraform，具备基础设施自动化经验。\n5. 掌握Shell/Python/Go至少一门，具备底层脚本开发能力。\n6. 具有服务意识，善于思考，积极主动、认真负责，具备高度责任感和敬业精神。\n加分项：\n1. 从零到一主导Istio服务网格项目落地。\n2. 熟悉Linkerd、Kuma等其他服务网格技术，或APISIX、Kong等API Gateway。\n3. 具备AWS、阿里云、GCP等公有云环境下的云原生技术实践经验。",
+    "infos": "1. 主导公司级 Istio 服务网格的规划、架构设计、部署和实施，确保高性能、高可用和可扩展性。\n2. 负责 Istio 控制平面和数据平面的部署、升级、监控、维护及稳定性建设，包括可观测性、灾备和应急预案。\n3. 基于 Istio 完善服务治理体系，包括智能路由、灰度发布、蓝绿部署、A/B测试等动态流量管理，以及熔断、超时重试、故障注入等。\n4. 深入研究 Istio 及 Envoy 原理，持续开展性能分析和调优，解决大规模集群中的性能瓶颈。\n5. 完善 Istio 问题排查流程和工具链，快速定位并解决服务通信、策略配置、性能抖动等疑难问题。\n6. 作为服务网格技术专家，负责培训、知识分享和文档建设，沉淀经验，赋能技术团队。\n7. 跟进 Istio 及云原生社区发展，探索 Gateway API、eBPF 等新技术和工具，推动基础架构演进。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Shell",
+        "云计算",
+        "应急响应",
+        "网络排障",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 64044,
+    "job_name": "云计算研发-web开发工程师",
+    "recruit_type": "社招",
+    "query": "云计算工程师",
+    "requirements": "1、一年以上开发经验，熟练使用主流开发框架。\n2、熟悉Linux系统，至少熟悉一种数据库，有扎实的算法和数据结构基础，熟悉常用设计模式；\n3、具备云计算相关经验，了解云平台架构、原理，熟练使用常用云服务，有基于云服务的开发经验者优先。",
+    "infos": "华为OD职位\n1、华为云官网，业务上覆盖了官网，云市场，社区开发者，用户中心，以及移动端App。\n2、团队前端技术上，除了静态页面开发之外，前端框架主要使用Vue和Angular，这里包括了移动端MobileWeb和控制台类的页面；同时为了做到复用，对于静态页面，Vue和Angular都在进行组件化相关的工作。\n3、部门的日常开发有内部的各种规范，其中的编码规范，几个月前贡献成为整个Cloud BU的规范执行，在前端工程化这块，有自己开发维护的脚手架，并以此为核心，开发了各种效率和质量插件，以及一键生成，运行，发布各种前端项目的套件，我们反感各种重复工作，并利用各种手段自动化。\n4、作为大前端，NodeJS当然也少不了，主要应用在通过SSR优化前端性能，通过GraphQL归并接口字段，当前也有业务直接使用华为云Serverless函数服务，框架上我们当前主要使用egg。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "云计算",
+        "华为",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 453501,
+    "job_name": "安全工程师",
+    "recruit_type": "校招",
+    "query": "安全工程师",
+    "requirements": "1、2027届毕业生，本科及以上学历；2、熟悉信息安全领域的技术，有丰富实操经验；3、熟悉web安全、主机安全或者移动安全，深入理解相关框架和系统；4、熟悉安全原理和相关防御技术；5、积极向上，价值观正直，沟通合作能力强；6、对技术有热情，责任心强，自我驱动能力强。加分项：有CVE、CTF比赛奖项、SRC致谢。",
+    "infos": "1、持续推进公司安全体系建设，切实提升公司应用系统安全能力；2、设计并开发大规模高可用的安全应用、组件和系统，防止公司内主机遭受病毒、木马等攻击；3、制定公司安全开发流程，并落地实施，按需针对内部架构实施安全评审；4、针对公司内部系统实施周期性的渗透测试、红蓝演练等工作，及时发现内部系统安全问题并推动整改；5、紧随各类前沿技术研究、情报等，及时预警当前体系的各种问题并推动整改；6、其他安全研究相关工作，包括密码学研究、Web、二进制、移动系统相关安全技术研究。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "攻防",
+        "渗透测试"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430503,
+    "job_name": "网络工程师（实习）",
+    "recruit_type": "校招",
+    "query": "网络工程师",
+    "requirements": "任职要求：\n1、学习能力强、有一定的思维分析力\n2、有较强沟通能力，能与同事、外单位协作人员顺畅沟通\n3、有无经验均可，可接纳应届毕业生(不限制专业)\n职位福利:包住、包吃、带薪年假、绩效奖金、五险一金、出差补贴",
+    "infos": "岗位职责：\n1、负责日常技术运营维护、事务处理\n2、可以掌握计算机软件及网络的运维技术\n3、熟悉基础设施的运行和维护\n4、负责突发事件的快速响应和排查系统及网络故障的能力。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 475757,
+    "job_name": "软件开发/AI运维开发工程师",
+    "recruit_type": "实习",
+    "query": "运维工程师",
+    "requirements": "AI工程师 要求：\n1、计算机或人工智能相关专业，具备一个及以上大型实际软件项目经验，独立承担过关键子模块的开发工作，熟练运用至少一门编程语言(C++ /Java/Python等)；\n2、熟悉Tensorflow/scikit-learn/xgboost/Caffe/MindSpore/pytorch等主流深度学习框架的使用，具备AI算法开发及应用经验者优先；\n3、熟悉深度神经网络、计算机视觉、机器人导航定位、运动规划、机器学习算法和知识图谱等的至少一种，能够针对算法特点与芯片硬件特点设计最佳算法实现方式并优化部署或者有数据分析、挖掘、建模等方面的背景；\n4、了解编程规范/惯用法/设计模式，掌握OOD/业界常用框架优先。\n软件开发工程师要求：\n1、计算机、软件、通信、AI等相关专业本科及以上学历；\n2、热爱编程，基础扎实，熟悉掌握但不限于 JAVA/C++/C/Python/JS/HTML/GO/Rust等编程语言中的一种或数种，有良好的编程习惯；\n3、具备独立工作能力和解决问题的能力、善于沟通，乐于合作，热衷新技术，善于总结分享，喜欢动手实践；\n4、对数据结构、算法有一定了解；\n5、优选条件：\n（1）熟悉TCP/IP协议及互联网常见应用和协议的原理；\n（2）有IT应用软件、互联网软件、IOS/安卓等相关产品开发经验，不满足于课堂所学，在校期间积极参加校内外软件编程大赛或积极参与编程开源社区组织。",
+    "infos": "软件开发工程师：\n1，负责核心业务系统的后端开发与维护，参与需求分析、系统架构设计及技术选型；\n2，编写高质量、可维护的代码，确保系统的高可用性和高性能；解决开发过程中的技术难题，优化系统性能瓶颈；\n3，参与代码评审，推动团队代码规范落地；配合前端及测试团队完成功能联调与bug修复；\nAI工程师：\n1，负责AI算法模型的设计、开发与优化，包括自然语言处理、计算机视觉或推荐系统等方向；\n2，参与数据清洗、特征工程及模型训练流程搭建；\n3，跟进前沿AI技术动态，引入新算法提升业务效果；\n4，解决模型在推理效率、准确率及稳定性方面的问题；\n5，与产品、后端团队紧密合作，推动AI能力落地至生产环境。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365759,
+    "job_name": "软件开发工程师（云计算产品）",
+    "recruit_type": "社招",
+    "query": "云计算工程师",
+    "requirements": "1、熟练应用Java、Go、Rust、C/C++、Lua、Python等主流语言中的一种或多种，熟悉常用的数据结构和算法，通过可信考试；\n2、全日制统招本科及以上毕业；",
+    "infos": "1. 业界洞察、竞争分析，跟踪云计算可用性研究方向与热点，分析先进架构和技术；\n2. 竞争力构建，包括可用性相关架构设计、算法研究、技术原型、核心代码开发等；\n3. 服务和组件的设计、开发、测试，为华为云提供可用性公共平台；",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "云计算",
+        "华为"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461709,
+    "job_name": "云计算开发工程师",
+    "recruit_type": "实习",
+    "query": "云计算工程师",
+    "requirements": "1 .计算机、软件工程或相关专业本科及以上学历；\n2. 具备扎实的编程基础，熟练掌握Java/Go/Python中至少一门语言，对数据结构与算法有良好理解；\n3. 对DevOps、云原生、AI工程化等领域有浓厚兴趣，有相关开源项目、实习经历或课程设计者优先；\n4. 具备优秀的逻辑思维与问题拆解能力，对“提升效率”有天然的敏感度和热情；\n5. 拥有良好的沟通协作意识，能够在跨团队项目中清晰表达技术方案并推动落地。",
+    "infos": "1. 一站式研发效能平台建设：整合全生命周期工具链，打通数据孤岛，构建可视化效能度量体系，为研发提效提供精准数据支撑；\n2. AI Native研发范式建设：落地智能编码、AI评审、智能测试等AI原生应用，推动研发模式从“工具辅助”向“AI驱动”升级，提升代码质量与交付效率；\n3. CI/CD与容器平台建设：构建基于Kubernetes的高可用容器化流水线，优化构建调度引擎与制品管理，完善发布编排与资源调度能力，支撑海量业务高频迭代的稳定交付与弹性伸缩。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "NAT",
+        "Python"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 471021,
+    "job_name": "运维开发工程师开发工程师",
+    "recruit_type": "社招",
+    "query": "运维工程师",
+    "requirements": "任职要求\n本科及以上学历，计算机相关专业优先，4 年以上运维开发或后端开发经验。\n精通 Python，熟悉至少一种主流 Web 框架；熟练使用 Golang，有实际项目经验。\n熟悉 AI Coding 辅助开发工具（如 Codex、Cursor 等），并能有效应用于日常开发。\n熟悉 Linux 系统、网络基础，具备良好的问题排查能力。\n熟悉 MySQL/PostgreSQL 等关系型数据库，了解 Redis、MongoDB 等常用组件。\n了解 Docker、Kubernetes 及云原生技术栈者优先。\n具备良好的业务理解能力、自驱力和团队协作精神。\n加分项\n有 FinOps、数据库管理平台或 CMDB 相关系统开发经验。\n有运维自动化、智能化（如异常检测、根因分析）落地经验。",
+    "infos": "职位描述\n负责公司内部核心运维平台（FinOps 成本管理平台、数据库管理平台、CMDB 配置管理数据库）的设计与开发，推动各平台的自动化与智能化能力建设，持续提升运维效率与系统稳定性。\n岗位职责\n参与 FinOps、数据库管理平台、CMDB 等运维系统的需求分析、架构设计与核心功能开发。\n结合 AI Coding 工具，优化开发流程，提升编码效率与代码质量。\n深入挖掘运维场景中的自动化和智能化机会，通过技术手段降低人工干预，提升平台的自服务能力。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365765,
+    "job_name": "软件测试工程师（云计算）",
+    "recruit_type": "社招",
+    "query": "云计算工程师",
+    "requirements": "1、掌握相关自动化测试框架，具备自动化脚本能力，熟练使用常用脚本语言；\n2、全日制统招本科及以上学历；",
+    "infos": "1、承担工业软件云aPaas解决方案测试验证，包括功能测试，自动化执行，标准化质量评估，以满足上线要求。\n2、承担工业软件云aPaas平台的DFX测试工作，聚焦解决方案层面的用户体验、性能测试、可靠性、可服务性、安全测试，看护版本DFX质量。\n3、主动进行版本改进识别并落地，不断提升版本测试效率。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 464976,
+    "job_name": "软件技术支持工程师",
+    "recruit_type": "实习",
+    "query": "信息安全",
+    "requirements": "岗位要求\n1.具备扎实的嵌入式软件知识，熟悉C或C++编程技能。 2.具备良好的沟通表达能力和人际交往能力、团队协作能力、具备亲和力。 3.熟悉Linux/Android系统开发者优先；适应长期出差或驻外者优先；英语流利（听说读写）者优先。",
+    "infos": "岗位职责\n作为嵌入式软件技术支持工程师，您将有机会深度参与全球前沿交互显示产品、智慧家电或音视频产品的全生命周期管理。您将以扎实的嵌入式技术为基础，衔接研发、客户与市场，既要参与软件的开发维护，也要全程对接客户需求、跟进订单交付，在技术落地与客户服务中锤炼综合能力，助力产品创新与市场拓展。 方向：单片机、Linux、ARM、Android嵌入式系统，聚焦智能显示领域全球客户技术支持与软件配套服务 1.软件开发与维护：负责嵌入式软件的开发、代码维护，确保产品质量，并进行必要的开发维护以适应不断变化的技术需求。 2.客户沟通与需求管理：与客户紧密沟通，准确理解并整合他们的需求，同时跟踪和管理软件缺陷和项目进展。 3.订单跟进： 负责订单的全程管理，从客户下单到产品交付，确保订单固件的顺利进行，提升客户满意度。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461146,
+    "job_name": "功能安全工程师-汽车",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、车辆工程、汽车电子、电控、自动化、机械等相关专业；\n2、懂汽车电子基础：通讯总线、电控系统、嵌入式软件的基本知识；\n3、逻辑清晰，会做风险分析、文档撰写严谨细致；\n4、英语能读写英文标准与资料；\n5、热爱汽车产品，对汽车行业发展有热情；\n6、了解功能安全/预期功能安全为佳。",
+    "infos": "1、负责整车架构的功能安全的概念开发和需求导出；\n2、负责新车型功能安全开发的安全管理、跨域协调；\n3、负责新技术以及复杂功能的功能安全解决方案的制定及评审；\n4、落实功能安全流程、方法论、最佳实践在项目上的应用。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 477405,
+    "job_name": "运维实习生",
+    "recruit_type": "校招",
+    "query": "IT运维",
+    "requirements": "1.本科及以上学历，计算机科学与技术、软件工程、网络工程、信息安全、电子信息、自动化等相关专业\n2. 计算机基础扎实，理解操作系统、计算机网络、数据结构、数据库等核心知识；\n3. 熟悉Linux操作系统（CentOS/Ubuntu），掌握常用命令，具备基本的系统配置和问题排查能力；\n4. 掌握至少一种编程语言（Python/Shell/Go），具备编写自动化脚本的基本能力；\n5.了解Docker容器技术的基本概念，对Kubernetes有初步了解",
+    "infos": "方向一：云平台日常运维与稳定性保障\n1. 参与公司云平台（公有云/私有云/混合云）的日常运维工作，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理；\n2. 负责云平台告警的初步响应与处理，协助排查系统异常、服务故障等常见问题，并做好问题记录与跟踪闭环；\n3. 协助完成云平台资源的容量分析、性能调优及成本优化，保障平台SLA达成；\n4. 参与系统变更、发布部署等运维操作，确保操作标准化、可追溯；\n5. 参与运维文档、操作手册（SOP）的编写和维护，沉淀运维实践。\n方向二：自动化运维与工程化能力建设\n1. 参与公司云平台（公有云/私有云/混合云）的日常运维工作，包括云主机、容器、负载均衡、对象存储等云资源的巡检、监控与配置管理；\n2. 参与运维自动化工具和脚本的开发（Python/Shell等），逐步替代手工操作，提升运维效率；\n3. 参与监控体系（Prometheus/Grafana等）的维护与迭代，协助完善告警规则和可观测性建设；\n4. 参与CI/CD流水线的日常维护与优化，支撑业务系统的持续交付；\n5. 负责运维文档、操作手册（SOP）的编写和维护，沉淀运维实践。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 294012,
+    "job_name": "运维工程师(J21037)",
+    "recruit_type": "社招",
+    "query": "运维工程师",
+    "requirements": "1.5年以上Linux运维经验，2年以上10+人的团队管理经验。\n2.熟悉常用的中间件并有优化和排错的能力(lvs、keepalived、nginx、tomcat、Haproxy等相关软件的安装和优化)；\n3.熟悉常用的监控、日志、数据分析的开源软件\n4.熟练掌握php/python/perl/ruby 任一到两门编程语言，有较好的编程经验；\n5.对大型互联网常用的一些freeipa、saltstack/ansible、docker等应用有较深入的研究\n6.熟悉云服务相关技术，具备平台相关产品的运维经验者优先",
+    "infos": "1.负责应用运维团队的管理工作\n2.负责互联网应用服务器集群的部署、升级、维护、调优及故障应急响应和排除；\n3.负责部门内部应用的运营、管理和优化；\n4.优化服务器软件性能，提出建设意见，提高运行和管理效率；\n5.指导编写各种系统脚本，服务器部署架构的研究和优化，自动化技术研究。",
+    "baseline": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "Ansible",
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469519,
+    "job_name": "2027届校招-安全工程师（北京）(J14871)",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1. 2027年毕业，本科及以上学历，计算机、软件、网络工程，信息安全等相关专业；\n2. 热受安全工作，具备良好的职业操守，认同安全行业的发展前景；\n3. 对安全技术或安全合规有深厚的兴趣，愿意从事安全相关的工作；\n4. 使用过常用的自动化安全测试工具，至少熟悉hp webinspect nmap metasploit其中的一种，或者有webgoat、burpsuit等测试工具使用经验者优先；\n5. 有安全攻防比赛经验、在补天等漏洞平台提交过漏洞、有HW相关经验者优先；\n6. 对ISO27001或等保三级等安全合规标准有一定的了解，并有兴趣做相关工作者优先；\n7. 对安全相关的法律法规有深厚兴趣并进行过相关研究者优先；\n8. 性格外向，具备良好的沟通协调能力。\n9、参加过黑客大赛者优先。",
+    "infos": "1. 负责公司产品及服务的安全测试和渗透测试；\n2. 负责安全漏洞修复的推进和考核；\n3. 负责跟客户进行安全漏洞的技术沟通与交流；\n4. 负责公司安全风险评估、合规差距分析、问题整改及审计支持；\n5. 负责安全相关规章制度与流程的制定与优化；\n6. 负责安全基线的制定与落实；\n7. 负责安全意识培训与法律宣贯；\n8. 负责与监管机构的联络和沟通；\n9. 负责支持客户方安全合规审计需求。\n10、安全合规性检查",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Nmap",
+        "安全审计",
+        "攻防",
+        "渗透测试",
+        "等保",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461714,
+    "job_name": "安全合规工程师",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、本科及以上，信息安全/计算机/网络/通信/电子信息等相关背景，具备网络，计算机，通信，信息安全，数据安全相关技术基本理论基础，对网络安全，信息安全，数据安全风险和防护措施有探索和钻研精神；\n2、知晓网络安全和数据隐私相关的法律法规，了解国际和国内安全标准；\n3、具备较强的人际交往和沟通能力，擅长跨部门合作及内外部协调，责任心强，工作态度积极主动；\n4、具有信息安全背景优先，具有手机厂商，互联网合规/检测机构实习经验优先；\n5、有安全合规经验者优先，如ISO27001、隐私相关标准认证等，持有CISA、CISSP、CIPP相关资质证书的优先。",
+    "infos": "1、调研集团各产品存在的安全和隐私合规问题，并推动业务方整改；\n2、维护日常隐私合规监控体系，定期统计分析各项隐私合规运营指标；\n3、参与各类安全与隐私合规认证项目（如ISO/IEC 27001、CCRC、ISO/IEC 27701等），推动集团内部各个部门产品达到认证要求；\n4、解决集团各部门安全与隐私需求，以安全与隐私视角对业务需求进行评估与审核；\n5、对接监管机构、上级部门的信息安全排查、整改工作。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": [
+        "CISA",
+        "CISSP"
+      ]
+    }
+  },
+  {
+    "id": 460581,
+    "job_name": "安全工程师",
+    "recruit_type": "实习",
+    "query": "安全工程师",
+    "requirements": "1、本科及以上学历；\n2、良好的计算机基础，熟悉操作系统，网络基础原理；\n3、良好的编码能力，熟练使用一种语言，如Java、Python、Shell、Lua；\n4、对安全技术（如Web安全、移动安全、系统安全）感兴趣，并愿意持续投入研究。\n加分项：\n1、熟练使用SQLmap、Burp Suite、Metasploit等常见安全测试工具，了解原理，熟悉代码并且对其进行过二次开发；\n2、在安全社区比较活跃，提交过高质量安全漏洞或者安全分析文章；\n3、开发社区活跃，有开源过安全相关代码；\n4、有互联网安全团队实习经验。",
+    "infos": "1、产品安全测试，安全评估，以及代码安全审计；\n2、对网络入侵，业务风险事件进行响应处理；\n3、跟踪安全动态，研究前沿安全技术，对互联网重大安全漏洞进行响应分析；\n4、快手安全相关系统如企业安全网关、扫描器、WAF、4A系统、入侵检测、漏洞挖掘、安全大数据分析平台开发、建设。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "IDS/IPS",
+        "Python",
+        "Shell",
+        "WAF",
+        "安全审计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 466881,
+    "job_name": "安全解决方案工程师",
+    "recruit_type": "社招",
+    "query": "网络安全",
+    "requirements": "1. 本科及以上学历，网络空间安全、信息安全、计算机科学与技术、软件工程、人工智能等相关专业优先。\n2. 具备扎实的计算机基础，掌握Linux基本操作、TCP/IP及常见网络协议，熟悉至少一种编程或脚本语言，如Python、Java、Go、C/C++等。\n3. 对网络安全或软件安全具备基础认识，了解常见漏洞、安全测试、应用安全、软件供应链安全、DevSecOps等概念中的部分内容即可，不要求具备完整的安全产品经验。\n4. 具备良好的英文技术资料阅读能力，能够学习英文产品文档、技术文档及厂商培训材料。\n5. 具备较强的学习能力、问题分析能力和沟通表达能力，愿意面对陌生技术和实际客户问题，能够通过实验和资料研究独立解决问题。\n加分项：\n1. 有CTF、网络安全竞赛、安全研究、开源项目或相关实习经历；\n2. 了解SAST、SCA、SBOM、漏洞管理、DevSecOps、供应链安全、嵌入式安全等方向；\n3. 使用过Docker/Kubernetes、CI/CD或主流云平台；\n4. 对LLM、RAG、AI Agent、MCP以及AI Security有实践或长期兴趣；\n5. 有技术博客、技术分享、Demo开发或解决方案类项目经验。",
+    "infos": "1. 安全产品技术支持与解决方案设计：负责网络安全、应用安全、软件供应链安全等产品的技术学习和客户支持，参与需求分析、技术交流、方案设计、产品演示及POC验证。\n2. 安全技术研究与产品能力建设：围绕第三方风险管理、应用安全、开源软件治理、SBOM、嵌入式/IoT安全、DevSecOps等方向开展技术研究和产品验证，形成可复用的技术能力。\n3. AI Security方向探索与方案建设：跟踪大模型、AI Agent、MCP等企业AI应用带来的安全和治理需求，参与AI访问控制、模型与Agent治理、Guardrails、AI应用安全等相关方案研究和Demo建设。\n4. 技术资产与业务赋能：沉淀产品手册、技术FAQ、解决方案、Demo、POC方案、竞品分析和培训材料，为销售、市场及其他技术人员提供产品和方案支持。\n5. 项目与合作伙伴支持：与销售、市场、客户及厂商技术团队协作，参与从商机技术交流、POC验证到项目实施和问题处理的全过程，并持续跟踪厂商产品及行业技术变化。",
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "云计算"
+      ],
+      "certs": []
+    }
+  }
+]

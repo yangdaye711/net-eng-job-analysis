@@ -1,0 +1,1262 @@
+[
+  {
+    "id": 460848,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "Shell",
+        "agent 开发框架",
+        "ai 护栏",
+        "api 安全",
+        "guardrails",
+        "langchain",
+        "llamaindex",
+        "llm 推理机制",
+        "owasp top 10 for llm 风险分类",
+        "rag 架构",
+        "ssrf",
+        "威胁建模",
+        "工具调用安全",
+        "差分隐私",
+        "提示词攻击",
+        "数据库安全",
+        "权限逻辑漏洞",
+        "注入",
+        "直接/间接提示词注入",
+        "脱敏算法",
+        "越权提权"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460746,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "ai",
+        "c/c++",
+        "ctf竞赛",
+        "go",
+        "大模型",
+        "安全",
+        "开源项目",
+        "顶会论文"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 67720,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "c",
+        "c++",
+        "flink",
+        "hadoop",
+        "java",
+        "js",
+        "spark",
+        "spring",
+        "大数据开发"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461145,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 424909,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "网络运维"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 471959,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "ai安全",
+        "c/c++",
+        "java",
+        "os",
+        "os安全",
+        "威胁分析",
+        "应用安全",
+        "攻击溯源",
+        "数据库",
+        "漏洞挖掘",
+        "网络安全",
+        "防火墙"
+      ],
+      "certs": [
+        "HCIE",
+        "hcna",
+        "hcnp"
+      ]
+    }
+  },
+  {
+    "id": 335008,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 465426,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "5g nr",
+        "Python",
+        "c#",
+        "lte",
+        "matlab",
+        "rf",
+        "vee",
+        "信号处理",
+        "团队协作",
+        "嵌入式系统",
+        "系统集成",
+        "英语",
+        "问题解决"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 459890,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 460907,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "arm",
+        "c/c++",
+        "dsp",
+        "射频",
+        "嵌入式软件开发",
+        "无线网络",
+        "汇编",
+        "英文",
+        "软件开发"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460582,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Windows Server",
+        "ad域控",
+        "exchange邮件系统",
+        "go",
+        "网络基础知识"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430170,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "burpsuit",
+        "iso27001",
+        "metasploit",
+        "webgoat",
+        "webinspect",
+        "等保"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461594,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 458885,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "agent 安全",
+        "constitutional ai",
+        "dpo",
+        "pytorch",
+        "red teaming",
+        "rlhf",
+        "多模态安全",
+        "安全对齐",
+        "对抗性思维",
+        "工具调用安全",
+        "风险敏感度"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 305073,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "web服务",
+        "网络监控"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460926,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "mimo",
+        "ofdm",
+        "信号系统",
+        "通信原理"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436499,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "2g",
+        "3g",
+        "4g",
+        "5g",
+        "Python",
+        "bluetooth",
+        "c",
+        "c#",
+        "c++",
+        "gnss",
+        "数字信号处理",
+        "无线网络",
+        "通信原理"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430161,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "c#",
+        "java",
+        "web服务",
+        "网络监控"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 451580,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 460779,
+    "qwen": {
+      "edu": "博士",
+      "work_year": "不限",
+      "skills": [
+        "BGP",
+        "Linux",
+        "OSPF",
+        "Python",
+        "TCP/IP",
+        "VLAN",
+        "VPN",
+        "ai训练推理gpu集合通信",
+        "golang",
+        "rdma协议栈",
+        "拥塞控制算法",
+        "操作系统",
+        "数据结构与算法",
+        "计算机网络",
+        "通信中间件",
+        "高性能网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460687,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "SDN",
+        "c/c++",
+        "golang",
+        "ibn平台研发",
+        "java",
+        "vxlan网关",
+        "交换机",
+        "光传输网络管控平台",
+        "可视化",
+        "安全网关",
+        "操作系统",
+        "故障诊断",
+        "数据结构与算法",
+        "流量调度网关",
+        "网关系统研发",
+        "网络大数据平台研发",
+        "网络监控",
+        "网络自动化",
+        "计算机体系结构",
+        "计算机网络",
+        "负载均衡",
+        "遥测（telemetry/int）",
+        "高性能网络（rdma/高性能用户态协议栈）系统研发"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469847,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "4g lte",
+        "5g ran",
+        "5g sa/nsa网络架构",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "redcap",
+        "sql",
+        "人工智能",
+        "数据分析",
+        "数据通信网络",
+        "机器学习"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465122,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "BGP",
+        "Linux",
+        "OSPF",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "VLAN",
+        "VPN",
+        "app安全漏洞",
+        "dast动态应用安全检测",
+        "sast静态应用安全检测",
+        "web漏洞",
+        "云计算",
+        "交换机",
+        "渗透测试",
+        "网络运维",
+        "路由器",
+        "防火墙"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 402054,
+    "qwen": {
+      "edu": "大专",
+      "work_year": "不限",
+      "skills": [
+        "系统集成",
+        "网络排障",
+        "网络设备和维护工具使用",
+        "网络调试"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475056,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "appscan",
+        "awvs",
+        "burpsuite",
+        "c++",
+        "cobalt strike",
+        "java",
+        "jmeter",
+        "loadrunner",
+        "msf",
+        "sqlmap",
+        "sql注入",
+        "web应用安全",
+        "xss",
+        "主机系统安全",
+        "命令执行",
+        "密码技术",
+        "攻击检测与防御",
+        "数据安全",
+        "文件上传",
+        "文件包含",
+        "渗透测试",
+        "移动app安全",
+        "等保",
+        "网络安全"
+      ],
+      "certs": [
+        "等保",
+        "风险评估"
+      ]
+    }
+  },
+  {
+    "id": 423879,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "c++",
+        "mysql",
+        "市场信息",
+        "服务器部署",
+        "硬件集成",
+        "系统运维",
+        "网络架构搭建",
+        "虚拟化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475731,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "agent基础架构",
+        "ai开发框架",
+        "c",
+        "c++",
+        "go",
+        "java",
+        "mindspore",
+        "orm",
+        "pytorch",
+        "tensorflow",
+        "任务规划",
+        "仿真验证",
+        "分布式",
+        "单元测试",
+        "后训练",
+        "基础算法",
+        "大数据",
+        "大数据业务组件",
+        "大模型微调",
+        "工具调用",
+        "强化学习",
+        "微服务",
+        "推理部署",
+        "操作系统",
+        "数据库",
+        "数据清洗",
+        "数据结构",
+        "模型调优",
+        "版本迭代",
+        "算法工程化全流程",
+        "算法建模",
+        "编译器",
+        "记忆管理",
+        "软件算法",
+        "通信算法",
+        "问题拆解",
+        "集群调度技术",
+        "高并发系统设计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 463665,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "flink实时计算",
+        "hive",
+        "java",
+        "java虚拟机",
+        "kafka",
+        "mybatis",
+        "mysql数据库",
+        "redis缓存",
+        "spring boot",
+        "低代码开发",
+        "分布式协议与构架",
+        "多线程编程",
+        "大数据相关知识",
+        "大模型应用",
+        "常用的数据结构",
+        "常用算法",
+        "网络编程",
+        "英语四级",
+        "风控算法"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461713,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "Python",
+        "TCP/IP",
+        "agent安全",
+        "ai coding",
+        "burp suite",
+        "go",
+        "java",
+        "mitm proxy",
+        "owasp top 10",
+        "提示词注入",
+        "逻辑漏洞"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436501,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "5g",
+        "Linux",
+        "Python",
+        "TCP/IP",
+        "c",
+        "c++",
+        "lte",
+        "英语"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475219,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "ai 助手",
+        "mysql",
+        "sql 优化",
+        "主从复制",
+        "事务及锁机制",
+        "备份恢复",
+        "索引设计",
+        "网络自动化",
+        "高可用方案"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465125,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "app安全漏洞",
+        "dast",
+        "sast",
+        "web安全",
+        "web漏洞",
+        "前后端开发",
+        "安全漏洞",
+        "应用安全",
+        "渗透测试",
+        "计算机网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 444497,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "5-10年",
+      "skills": [
+        "fmea",
+        "fta",
+        "iso 26262",
+        "感知",
+        "控制",
+        "自动驾驶系统软硬件架构",
+        "规划",
+        "预期功能安全（sotif）"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 101663,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 477355,
+    "qwen": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 174797,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Linux",
+        "sql",
+        "中间件",
+        "抗压",
+        "数据通信",
+        "路由交换"
+      ],
+      "certs": [
+        "redhat"
+      ]
+    }
+  },
+  {
+    "id": 429351,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "c/c++",
+        "go",
+        "http/https",
+        "安全运营",
+        "容量管理",
+        "弹性计算",
+        "性能调优",
+        "持续交付",
+        "故障分析",
+        "流量分配",
+        "网站加速"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365763,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475737,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "agent基础架构",
+        "agent模块开发",
+        "agent规划推理",
+        "ai",
+        "c",
+        "c++",
+        "go",
+        "java",
+        "mindspore",
+        "orm",
+        "pytorch",
+        "tensorflow",
+        "云计算",
+        "任务规划",
+        "仿真验证",
+        "分布式",
+        "后训练",
+        "基础算法",
+        "多模态",
+        "大数据",
+        "大模型",
+        "大模型微调",
+        "存储",
+        "工具调用",
+        "强化学习",
+        "微服务",
+        "操作系统",
+        "数据库",
+        "数据清洗",
+        "数据结构",
+        "智能agent技术",
+        "端侧大模型",
+        "算法",
+        "算法建模",
+        "编译器",
+        "网络",
+        "记忆管理",
+        "软件生态",
+        "集群调度技术",
+        "高并发系统设计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 109735,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "owasp top 10",
+        "安全培训",
+        "安全审计",
+        "安全评估",
+        "应急响应",
+        "渗透测试",
+        "漏洞扫描",
+        "网络安保",
+        "风险评估"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460901,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "arm开发",
+        "c/c++",
+        "dsp开发",
+        "嵌入式软件开发",
+        "无线网络",
+        "汇编"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465422,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "4g lte",
+        "5g",
+        "5g sa/nsa网络架构",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "redcap",
+        "sql",
+        "数据分析",
+        "汇报",
+        "沟通",
+        "组织和规划",
+        "谈判"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 456859,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "DNS",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "ci/cd",
+        "http协议",
+        "unix",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 470634,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "10年以上",
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Shell",
+        "a/b测试",
+        "apisix",
+        "aws",
+        "cni",
+        "csi",
+        "ebpf",
+        "envoy proxy",
+        "gateway api",
+        "gcp",
+        "go",
+        "ingress",
+        "istio",
+        "kong",
+        "kuma",
+        "linkerd",
+        "terraform",
+        "云原生技术",
+        "可观测性",
+        "安全机制",
+        "故障注入",
+        "智能路由",
+        "服务治理体系",
+        "服务网格",
+        "流量管理",
+        "灰度发布",
+        "熔断",
+        "蓝绿部署",
+        "超时重试",
+        "阿里云"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 64044,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "3-5年",
+      "skills": [
+        "angular",
+        "graphql",
+        "nodejs",
+        "serverless函数服务",
+        "ssr",
+        "vue",
+        "云计算",
+        "插件",
+        "数据库",
+        "编码规范",
+        "脚手架",
+        "设计模式"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 453501,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "BGP",
+        "Linux",
+        "OSPF",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "VLAN",
+        "VPN",
+        "web安全",
+        "主机安全",
+        "云计算",
+        "交换机",
+        "安全原理",
+        "渗透测试",
+        "相关防御技术",
+        "移动安全",
+        "网络运维",
+        "路由器",
+        "防火墙"
+      ],
+      "certs": [
+        "ctf",
+        "cve",
+        "src"
+      ]
+    }
+  },
+  {
+    "id": 430503,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "网络运维"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475757,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "TCP/IP",
+        "caffe",
+        "mindspore",
+        "ood",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "xgboost",
+        "互联网常见应用和协议",
+        "惯用法",
+        "机器人导航定位",
+        "机器学习算法",
+        "深度神经网络",
+        "知识图谱",
+        "编程规范",
+        "计算机视觉",
+        "设计模式",
+        "运动规划"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365759,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "c/c++",
+        "go",
+        "java",
+        "lua",
+        "rust",
+        "数据结构",
+        "算法"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461709,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "ai工程化",
+        "devops",
+        "go",
+        "java",
+        "云原生",
+        "开源项目",
+        "数据结构与算法",
+        "沟通协作"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 471021,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "ai coding",
+        "cmdb",
+        "codex",
+        "cursor",
+        "finops",
+        "golang",
+        "mongodb",
+        "mysql",
+        "postgresql",
+        "redis",
+        "数据库管理平台",
+        "网络基础"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365765,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 464976,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "android",
+        "arm",
+        "c",
+        "c++",
+        "单片机"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461146,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "功能安全",
+        "嵌入式软件",
+        "文档撰写",
+        "电控系统",
+        "通讯总线",
+        "预期功能安全",
+        "风险分析"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 477405,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "ci/cd流水线",
+        "云计算",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 294012,
+    "qwen": {
+      "edu": "不限",
+      "work_year": "10年以上",
+      "skills": [
+        "Ansible",
+        "Docker",
+        "Linux",
+        "Python",
+        "freeipa",
+        "haproxy",
+        "keepalived",
+        "perl",
+        "php",
+        "ruby",
+        "saltstack",
+        "tomcat",
+        "云服务",
+        "数据分析",
+        "日志",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469519,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "burpsuit",
+        "iso27001",
+        "metasploit",
+        "webgoat",
+        "webinspect",
+        "等保"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461714,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": [
+        "CISA",
+        "CISSP",
+        "cipp"
+      ]
+    }
+  },
+  {
+    "id": 460581,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "Shell",
+        "java",
+        "web安全",
+        "移动安全",
+        "系统安全",
+        "网络基础原理"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 466881,
+    "qwen": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "TCP/IP",
+        "c/c++",
+        "go",
+        "java",
+        "实验和资料研究能力",
+        "常见网络协议",
+        "沟通表达能力",
+        "英文技术资料阅读能力",
+        "问题分析能力"
+      ],
+      "certs": []
+    }
+  }
+]

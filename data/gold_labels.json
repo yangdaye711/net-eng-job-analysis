@@ -1,0 +1,1562 @@
+[
+  {
+    "id": 460848,
+    "job_name": "AI安全与隐私工程师",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "Shell",
+        "攻防",
+        "渗透测试"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "Python",
+        "Shell",
+        "攻防",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460746,
+    "job_name": "【快Star】安全工程师-安全攻防Agentic AI方向",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "攻防",
+        "应急响应",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "安全审计",
+        "应急响应",
+        "攻防"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 67720,
+    "job_name": "云计算软件开发工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "华为"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461145,
+    "job_name": "用户体验工程师(整车安全方向)-汽车",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 424909,
+    "job_name": "网络工程师（实习）",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "网络运维",
+        "网络排障"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 471959,
+    "job_name": "网络安全",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "TCP/IP",
+        "Linux",
+        "Python",
+        "Shell",
+        "防火墙",
+        "IDS/IPS",
+        "渗透测试",
+        "漏洞扫描",
+        "安全审计",
+        "攻防",
+        "华为"
+      ],
+      "certs": [
+        "HCIE"
+      ]
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "华为",
+        "安全审计",
+        "安全运营",
+        "应急响应",
+        "攻防",
+        "渗透测试",
+        "网络自动化",
+        "防火墙"
+      ],
+      "certs": [
+        "HCIE"
+      ]
+    }
+  },
+  {
+    "id": 335008,
+    "job_name": "运维",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 465426,
+    "job_name": "2027校招-系统集成工程师-北京",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "网络排障"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 459890,
+    "job_name": "【27秋招】AI安全与隐私工程师（实习）",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "攻防",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "ACL",
+        "IDS/IPS",
+        "安全审计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460907,
+    "job_name": "无线通信射频驱动工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460582,
+    "job_name": "系统运维工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Windows Server",
+        "Python",
+        "Shell"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Windows Server"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430170,
+    "job_name": "2026届校招-安全工程师（北京）(J14529)",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Nmap",
+        "渗透测试",
+        "攻防",
+        "等保",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Nmap",
+        "安全审计",
+        "攻防",
+        "渗透测试",
+        "等保",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461594,
+    "job_name": "安全工程师（测试验证）-汽车",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "应急响应"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 458885,
+    "job_name": "日常实习生-AI安全算法工程师-Qwen基础模型",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "攻防"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "ACL",
+        "IDS/IPS",
+        "Python",
+        "攻防",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 305073,
+    "job_name": "【校】应用运维工程师",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "TCP/IP",
+        "Linux",
+        "Shell",
+        "Python",
+        "网络监控",
+        "网络自动化",
+        "应急响应"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "应急响应",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460926,
+    "job_name": "短距通信测试开发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Shell",
+        "无线网络"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Shell",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436499,
+    "job_name": "[实习]无线通信软件开发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430161,
+    "job_name": "2026届校招-应用运维工程师（北京）(J14533)",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "TCP/IP",
+        "Linux",
+        "Shell",
+        "Python",
+        "网络监控",
+        "网络自动化",
+        "应急响应"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "应急响应",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 451580,
+    "job_name": "信息技术部.数据安全治理处.数据治理岗(J17637)",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460779,
+    "job_name": "【快Star】高性能网络研发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "博士",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "博士",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460687,
+    "job_name": "网络研发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "SDN",
+        "交换机",
+        "负载均衡",
+        "Docker",
+        "网络监控"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "SDN",
+        "交换机",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469847,
+    "job_name": "2027校招-无线网络工程师-南京",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "TCP/IP"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "NAT",
+        "Python",
+        "Shell",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465122,
+    "job_name": "开发工程师（安全项目方向）-深圳-27届校招(J10795)",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "渗透测试",
+        "漏洞扫描",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "安全审计",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 402054,
+    "job_name": "运维工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "大专",
+      "work_year": "应届",
+      "skills": [
+        "网络排障"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "大专",
+      "work_year": "应届",
+      "skills": [
+        "网络排障"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475056,
+    "job_name": "【2027】渗透测试工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "渗透测试",
+        "漏洞扫描",
+        "攻防",
+        "等保"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "攻防",
+        "渗透测试",
+        "漏洞扫描",
+        "等保"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 423879,
+    "job_name": "系统运维开发工程师开发工程师System DevOps Engineer",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Docker",
+        "虚拟化",
+        "网络监控",
+        "应急响应"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络监控",
+        "虚拟化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475731,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Docker",
+        "云计算",
+        "网络自动化",
+        "网络排障"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络排障",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 463665,
+    "job_name": "(2027届秋招)Java后台开发工程师-帐号/支付/安全/秩序平台",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 461713,
+    "job_name": "应用安全工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "Shell",
+        "Nmap",
+        "渗透测试"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Nmap",
+        "Python",
+        "Shell",
+        "渗透测试"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 436501,
+    "job_name": "[实习]无线通信研发测试工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "Linux",
+        "TCP/IP",
+        "Shell",
+        "无线网络"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475219,
+    "job_name": "运维实习生（DBA方向）",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Kubernetes",
+        "网络监控",
+        "应急响应"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络排障",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465125,
+    "job_name": "开发工程师（安全项目方向）-北京-27届校招（15k-25k）(J10796)",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "渗透测试",
+        "漏洞扫描",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "安全审计",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 444497,
+    "job_name": "功能安全工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "3-5年",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "不限",
+      "skills": [
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 101663,
+    "job_name": "车辆安全控制工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 477355,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "硕士",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 174797,
+    "job_name": "运维交付工程师（校招）（实习）",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "路由交换"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "路由交换"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 429351,
+    "job_name": "SRE运维研发实习生",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "网络自动化"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "安全运营",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365763,
+    "job_name": "软件测试工程师（云计算）",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 475737,
+    "job_name": "通信研发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Docker",
+        "云计算",
+        "网络自动化",
+        "网络排障"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络排障",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 109735,
+    "job_name": "安全服务经理",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "3-5年",
+      "skills": [
+        "安全审计",
+        "应急响应",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "3-5年",
+      "skills": [
+        "安全审计",
+        "应急响应",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 460901,
+    "job_name": "无线通信物理层软件工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "无线网络"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 465422,
+    "job_name": "2027校招-无线网络工程师-广州",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "TCP/IP"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "IDS/IPS",
+        "Linux",
+        "NAT",
+        "Python",
+        "Shell",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 456859,
+    "job_name": "【2027届秋招】运维开发工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "DNS",
+        "负载均衡",
+        "Kubernetes",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "DNS",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 470634,
+    "job_name": "资深运维工程师-服务网格&容器平台 (MJ001801)",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络排障",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Shell",
+        "云计算",
+        "应急响应",
+        "网络排障",
+        "网络监控",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 64044,
+    "job_name": "云计算研发-web开发工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "云计算"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "云计算",
+        "华为",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 453501,
+    "job_name": "安全工程师",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "攻防",
+        "渗透测试"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "攻防",
+        "渗透测试"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 430503,
+    "job_name": "网络工程师（实习）",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [
+        "网络运维",
+        "网络排障"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "应届",
+      "skills": [],
+      "certs": []
+    }
+  },
+  {
+    "id": 475757,
+    "job_name": "软件开发/AI运维开发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "TCP/IP"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365759,
+    "job_name": "软件开发工程师（云计算产品）",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "云计算"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Python",
+        "云计算",
+        "华为"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461709,
+    "job_name": "云计算开发工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "Docker",
+        "Kubernetes"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "NAT",
+        "Python"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 471021,
+    "job_name": "运维开发工程师开发工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "Python",
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "3-5年",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 365765,
+    "job_name": "软件测试工程师（云计算）",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Shell",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 464976,
+    "job_name": "软件技术支持工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "Linux"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461146,
+    "job_name": "功能安全工程师-汽车",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "不限",
+      "skills": [
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 477405,
+    "job_name": "运维实习生",
+    "recruit_type": "校招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Docker",
+        "Kubernetes",
+        "云计算",
+        "负载均衡",
+        "网络监控"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "云计算",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 294012,
+    "job_name": "运维工程师(J21037)",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "Ansible",
+        "Docker",
+        "负载均衡",
+        "网络监控",
+        "应急响应"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "不限",
+      "work_year": "5-10年",
+      "skills": [
+        "Ansible",
+        "Docker",
+        "Linux",
+        "Python",
+        "Shell",
+        "应急响应",
+        "网络监控",
+        "网络自动化",
+        "负载均衡"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 469519,
+    "job_name": "2027届校招-安全工程师（北京）(J14871)",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Nmap",
+        "渗透测试",
+        "攻防",
+        "等保",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "5-10年",
+      "skills": [
+        "Nmap",
+        "安全审计",
+        "攻防",
+        "渗透测试",
+        "等保",
+        "网络自动化"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 461714,
+    "job_name": "安全合规工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": [
+        "CISA",
+        "CISSP"
+      ]
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "网络监控"
+      ],
+      "certs": [
+        "CISA",
+        "CISSP"
+      ]
+    }
+  },
+  {
+    "id": 460581,
+    "job_name": "安全工程师",
+    "recruit_type": "实习",
+    "gold": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Python",
+        "Shell",
+        "WAF",
+        "IDS/IPS",
+        "安全审计"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "IDS/IPS",
+        "Python",
+        "Shell",
+        "WAF",
+        "安全审计"
+      ],
+      "certs": []
+    }
+  },
+  {
+    "id": 466881,
+    "job_name": "安全解决方案工程师",
+    "recruit_type": "社招",
+    "gold": {
+      "edu": "本科",
+      "work_year": "不限",
+      "skills": [
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "云计算"
+      ],
+      "certs": []
+    },
+    "baseline": {
+      "edu": "本科",
+      "work_year": "应届",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Python",
+        "Shell",
+        "TCP/IP",
+        "云计算"
+      ],
+      "certs": []
+    }
+  }
+]
